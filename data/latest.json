@@ -1,10 +1,10 @@
 {
   "date": "2026-10-14",
-  "crawl_time_utc": "2026-10-14T08:09:20.450849+00:00",
+  "crawl_time_utc": "2026-10-14T09:31:07.510892+00:00",
   "total_companies": 67,
-  "total_jobs": 693,
+  "total_jobs": 691,
   "stats": {
-    "total_found": 1400,
+    "total_found": 1398,
     "filtered_us": 0,
     "errors": 0,
     "dropped_stale": 707
@@ -1502,6 +1502,16 @@
     },
     {
       "company": "DuckDuckGo",
+      "title": "Senior C++ Engineer",
+      "location": "Japan (Remote) | Slovakia (Remote) | Spain (Remote) | Czechia (Remote) | Switzerland (Remote) | Estonia (Remote) | Singapore (Remote) | Slovenia (Remote) | Mexico (Remote) | Portugal (Remote) | USA (Remote) | Israel (Remote) | Kyrgyzstan (Remote) | Bulgaria (Remote) | Austria (Remote) | Iceland (Remote) | Croatia (Remote) | Hungary (Remote) | Ireland (Remote) | Canada (Remote) | South Africa (Remote) | Brazil (Remote) | Greece (Remote) | Mauritius (Remote) | UK (Remote) | Romania (Remote) | Cyprus (Remote) | Malta (Remote) | Latvia (Remote) | Argentina (Remote) | Bosnia and Herzegovina (Remote) | Poland (Remote) | Uruguay (Remote)",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/duck-duck-go/af93b075-d60a-4686-abeb-5949206d2f53",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T08:57:50.309+00:00"
+    },
+    {
+      "company": "DuckDuckGo",
       "title": "Senior Data Scientist",
       "location": "Slovakia (Remote) | Spain (Remote) | Czechia (Remote) | Switzerland (Remote) | Portugal (Remote) | USA (Remote) | Austria (Remote) | Iceland (Remote) | Hungary (Remote) | Ireland (Remote) | UK (Remote) | Romania (Remote) | Poland (Remote)",
       "department": "Data Science",
@@ -1612,16 +1622,6 @@
     },
     {
       "company": "ElevenLabs",
-      "title": "Applied AI Engineer",
-      "location": "Remote",
-      "department": "Growth",
-      "url": "https://jobs.ashbyhq.com/elevenlabs/b8a111fa-9fd5-44d0-97ed-8fd1280be4ef",
-      "board": "ashby",
-      "remote": null,
-      "posted_at": "2026-10-13T12:13:37.012+00:00"
-    },
-    {
-      "company": "ElevenLabs",
       "title": "Audiobook Specialists (Freelance)",
       "location": "United Kingdom | Spain | Germany | Brazil | Portugal | Mexico | France | India",
       "department": "Engineering & Product",
@@ -1719,6 +1719,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-04T19:09:07.422+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Deployment Strategist - South Korea",
+      "location": "Korea",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/cfcb55a7-17ce-43b5-ad4e-2111adff393a",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T08:27:44.838+00:00"
     },
     {
       "company": "ElevenLabs",
@@ -1902,6 +1912,16 @@
     },
     {
       "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - CoreMusic",
+      "location": "New York | Brazil | Paris | Poland | London | Amsterdam | Canada",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/a03536c8-8728-4007-aef2-460def03173e",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-13T11:43:26.151+00:00"
+    },
+    {
+      "company": "ElevenLabs",
       "title": "Full-Stack Engineer (Backend Leaning) - Creative Agents ",
       "location": "Remote",
       "department": "Engineering & Product",
@@ -1929,16 +1949,6 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-09T09:10:26.886+00:00"
-    },
-    {
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer (Backend-Leaning) - CoreMusic",
-      "location": "New York | Brazil | Paris | Poland | London | Amsterdam | Canada",
-      "department": "Engineering & Product",
-      "url": "https://jobs.ashbyhq.com/elevenlabs/a03536c8-8728-4007-aef2-460def03173e",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-13T11:43:26.151+00:00"
     },
     {
       "company": "ElevenLabs",
@@ -5513,12 +5523,12 @@
     {
       "company": "Tide",
       "title": "Director of Engineering, KYX",
-      "location": "India, Hyderabad | London",
+      "location": "United Kingdom | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8014190003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-06T00:17:57-04:00"
+      "posted_at": "2026-10-05T04:23:17-04:00"
     },
     {
       "company": "Tide",
@@ -5543,12 +5553,12 @@
     {
       "company": "Tide",
       "title": "Director of Engineering, KYX",
-      "location": "United Kingdom | London",
+      "location": "India, Hyderabad | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8014190003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-05T04:23:17-04:00"
+      "posted_at": "2026-10-06T00:17:57-04:00"
     },
     {
       "company": "Tide",
@@ -5632,16 +5642,6 @@
     },
     {
       "company": "Tide",
-      "title": "Inside Sales Executive (Fintech / SME Growth)",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006397003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-28T01:50:03-04:00"
-    },
-    {
-      "company": "Tide",
       "title": "Lead Country Commercial Manager for Payments UK",
       "location": "United Kingdom | London",
       "department": "",
@@ -5669,16 +5669,6 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-09-28T02:31:37-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Product Sales Executive (Banking & Payments)",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006396003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-28T01:49:10-04:00"
     },
     {
       "company": "Tide",
@@ -5719,26 +5709,6 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-07T04:23:15-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Sales Representative - International Markets",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7727286003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-10T07:04:28-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Sales Team Lead (Member Success)",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006412003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-28T05:21:47-04:00"
     },
     {
       "company": "Tide",
@@ -5783,22 +5753,22 @@
     {
       "company": "Tide",
       "title": "Senior Product Analyst",
-      "location": "India, Bengaluru | Hyderabad",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8000355003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-21T03:22:31-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Senior Product Analyst",
       "location": "India, Hyderabad | Hyderabad",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8000356003",
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-09-21T03:24:38-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Senior Product Analyst",
+      "location": "India, Bengaluru | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8000355003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-21T03:22:31-04:00"
     },
     {
       "company": "Tide",
@@ -5813,12 +5783,12 @@
     {
       "company": "Tide",
       "title": "Staff Mobile Engineer",
-      "location": "Serbia | Beograd",
+      "location": "Bulgaria | Beograd",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8014651003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7996938003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-06T11:39:05-04:00"
+      "posted_at": "2026-10-06T11:37:21-04:00"
     },
     {
       "company": "Tide",
@@ -5833,12 +5803,22 @@
     {
       "company": "Tide",
       "title": "Staff Mobile Engineer",
-      "location": "Bulgaria | Beograd",
+      "location": "Serbia | Beograd",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7996938003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8014651003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-06T11:37:21-04:00"
+      "posted_at": "2026-10-06T11:39:05-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Team Leader, Acquiring AR&I, Preventive Fraud, OM UK",
+      "location": "India, Hyderabad | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8032715003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-14T04:42:16-04:00"
     },
     {
       "company": "Tide",
@@ -5873,16 +5853,6 @@
     {
       "company": "Tide",
       "title": "VP Engineering, Ongoing Monitoring",
-      "location": "India, Hyderabad | London",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-14T05:43:54-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "VP Engineering, Ongoing Monitoring",
       "location": "Berlin, Germany | London",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
@@ -5899,6 +5869,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-09-14T05:20:03-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "VP Engineering, Ongoing Monitoring",
+      "location": "India, Hyderabad | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-14T05:43:54-04:00"
     },
     {
       "company": "Vannevar",
