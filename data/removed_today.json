@@ -1,67 +1,257 @@
 {
-  "date": "2026-10-14",
-  "crawl_time_utc": "2026-10-14T09:31:07.510892+00:00",
-  "total_removed": 6,
+  "date": "2026-10-15",
+  "crawl_time_utc": "2026-10-15T09:31:01.101559+00:00",
+  "total_removed": 25,
   "jobs": [
     {
-      "company": "ElevenLabs",
-      "title": "Applied AI Engineer",
-      "location": "Remote",
-      "department": "Growth",
-      "url": "https://jobs.ashbyhq.com/elevenlabs/b8a111fa-9fd5-44d0-97ed-8fd1280be4ef",
-      "board": "ashby",
-      "remote": null,
-      "posted_at": "2026-10-13T12:13:37.012+00:00"
-    },
-    {
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer (Backend-Leaning) - CoreMusic",
-      "location": "New York | Brazil | Paris | Poland | London | Amsterdam | Canada",
-      "department": "Engineering & Product",
-      "url": "https://jobs.ashbyhq.com/elevenlabs/a03536c8-8728-4007-aef2-460def03173e",
+      "company": "Casuno",
+      "title": "Field Marketing & Partnerships Manager",
+      "location": "Berlin/Remote",
+      "department": "Marketing",
+      "url": "https://jobs.ashbyhq.com/cosuno/0212be16-65a8-43c3-8d31-eb2a30f5b8a7",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-13T11:43:26.151+00:00"
+      "posted_at": "2026-09-24T10:12:34.496+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Revenue Enablement Program Manager - EMEA",
+      "location": "Europe | London",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/595a2d50-46a5-4ff9-af1c-d58cea9d8e68",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-20T16:46:49.814+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Senior Account Executive",
+      "location": "Vancouver",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/79faf16e-0f78-40bc-ae75-7d1e6674d7c7",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-02T23:00:12.294+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "AI Safety Engineer (Data)",
+      "location": "London",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/507e390a-eaeb-4000-936e-83e3e498c760",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-12T08:10:24.401+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Customer Success Lead - UK/I",
+      "location": "United Kingdom | London",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/8f37f4e5-83f8-4e7d-b3b6-b5b406bf4eb9",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-06T17:57:31.231+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Back-End Leaning)",
+      "location": "United Kingdom | Dublin | United States | New York | Sofia | Germany | Portugal | Poland | Madrid | Boston | Amsterdam | Bulgaria",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-07T19:11:45.370+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Flows",
+      "location": "United Kingdom | United States | Poland | Bulgaria",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/a1c86d02-e9df-4580-87e4-1333f2b83e94",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-09T09:10:26.886+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Growth Marketer- Reception.ai",
+      "location": "United States | United Kingdom",
+      "department": "Growth",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/8f79181f-192d-45d9-a8c3-ce3f533b7d7a",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-12T06:10:19.574+00:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Analista Administrativo",
+      "location": "São Paulo, São Paulo, Brazil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4424416009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-06T17:26:10-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Especialista de Controladoria",
+      "location": "São Paulo, São Paulo, Brazil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4380748009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-08-29T13:47:43-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Supervisor(a) de Operações – Reclame Aqui",
+      "location": "Brasil | São Paulo",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4409891009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-28T14:08:05-04:00"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Harness Engineer (100% Remote, Worldwide)",
+      "location": "Copenhagen | Denmark, Copenhagen | Sweden, Stockholm | Austria, Vienna",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/dshsu",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-25T18:30:28Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Technical Product Manager (QVAC) (100% remote)",
+      "location": "Delhi | India, Delhi",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/hubgf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T20:27:41Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote Worldwide)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Development",
+      "url": "https://careers.tether.io/o/55d4o",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:36:29Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote)",
+      "location": "London | United Kingdom, London",
+      "department": "Development",
+      "url": "https://careers.tether.io/o/rmht4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:34:53Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote)",
+      "location": "Abu Dhabi | United Arab Emirates, Abu Dhabi",
+      "department": "Development",
+      "url": "https://careers.tether.io/o/mtk6b",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:35:12Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote)",
+      "location": "Barcelona | Spain, Barcelona",
+      "department": "Development",
+      "url": "https://careers.tether.io/o/tr9wm",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:35:24Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote)",
+      "location": "Rio de Janeiro | Brazil, Rio de Janeiro",
+      "department": "Development",
+      "url": "https://careers.tether.io/o/r4mfc",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:35:35Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Development",
+      "url": "https://careers.tether.io/o/fr6pw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:35:56Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote)",
+      "location": "Dublin | Ireland, Dublin",
+      "department": "",
+      "url": "https://careers.tether.io/o/l8l1s",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:36:08Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Backend Engineer - Wallets (100% Remote)",
+      "location": "Hanoi | Vietnam, Hanoi",
+      "department": "Development",
+      "url": "https://careers.tether.io/o/y6nav",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-10T14:36:18Z"
     },
     {
       "company": "Tide",
-      "title": "Inside Sales Executive (Fintech / SME Growth)",
-      "location": "India, Delhi NCR",
+      "title": "Quality Assurance Lead, UK/Europe",
+      "location": "India, Hyderabad | Sofia",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006397003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8030483003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-09-28T01:50:03-04:00"
+      "posted_at": "2026-10-13T09:01:31-04:00"
     },
     {
-      "company": "Tide",
-      "title": "Product Sales Executive (Banking & Payments)",
-      "location": "India, Delhi NCR",
+      "company": "Wave Mobile Money",
+      "title": "Fraud Analyst",
+      "location": "\">Remote",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006396003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-28T01:49:10-04:00"
+      "url": "https://www.wave.com/en/careers/job/6146453004/",
+      "board": "generic",
+      "remote": true,
+      "posted_at": ""
     },
     {
-      "company": "Tide",
-      "title": "Sales Representative - International Markets",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7727286003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-10T07:04:28-04:00"
+      "company": "n8n",
+      "title": "Sales Data Analyst",
+      "location": "Germany | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Portugal | Poland | Serbia | Austria | Montenegro | London Office | Albania | Lithuania | Ireland | Bulgaria | Denmark | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/n8n/62309aac-598b-4cb0-bc1b-e0dad9cda130",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-15T14:47:28.784+00:00"
     },
     {
-      "company": "Tide",
-      "title": "Sales Team Lead (Member Success)",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006412003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-28T05:21:47-04:00"
+      "company": "n8n",
+      "title": "Sr Product Security Engineer | Remote | Europe",
+      "location": "Berlin Office | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Moldova | Kosovo | Portugal | Poland | Serbia | Germany | Austria | Finland | Montenegro | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/n8n/49e569f0-503e-4e42-a1ba-7e63684e90d3",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-13T13:48:21.468+00:00"
     }
   ]
 }

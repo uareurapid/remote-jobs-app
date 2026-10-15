@@ -1,47 +1,917 @@
 {
-  "date": "2026-10-14",
-  "crawl_time_utc": "2026-10-14T09:31:07.510892+00:00",
-  "total_new": 4,
+  "date": "2026-10-15",
+  "crawl_time_utc": "2026-10-15T09:31:01.101559+00:00",
+  "total_new": 91,
   "jobs": [
     {
+      "company": "AssemblyAI",
+      "title": "GTM Recruiter",
+      "location": "Remote",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4743943005",
+      "board": "greenhouse",
+      "remote": true,
+      "posted_at": "2026-10-14T19:41:26-04:00"
+    },
+    {
+      "company": "AssemblyAI",
+      "title": "Sr. Technical Recruiter",
+      "location": "Remote",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4743939005",
+      "board": "greenhouse",
+      "remote": true,
+      "posted_at": "2026-10-14T18:19:24-04:00"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Enterprise Account Executive-Melbourne",
+      "location": "Melbourne",
+      "department": "Go-To-Market",
+      "url": "https://jobs.ashbyhq.com/clickhouse/8642387a-86f4-417a-b0ff-070433c2d895",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-10-14T21:52:09.434+00:00"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Product Manager - Core Engineering (Security Features)",
+      "location": "United States | United Kingdom | Spain | Germany | The Netherlands",
+      "department": "Product",
+      "url": "https://jobs.ashbyhq.com/clickhouse/5411c0b8-c16d-4e8f-a0d8-5b83fbde2b2e",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T22:01:16.215+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)",
+      "location": "Europe | New York | Toronto",
+      "department": "Modeling",
+      "url": "https://jobs.ashbyhq.com/cohere/8a73f59d-41b7-42ed-8cc8-99afa0a2ba5f",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T10:10:53.170+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Member of Technical Staff - Post-training (Data Infrastructure)",
+      "location": "United States | Canada",
+      "department": "Modeling",
+      "url": "https://jobs.ashbyhq.com/cohere/eef82766-7e31-430f-a102-bc33a5022597",
+      "board": "ashby",
+      "remote": false,
+      "posted_at": "2026-10-14T10:17:51.603+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Revenue Enablement Manager - EMEA",
+      "location": "Europe | London",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/595a2d50-46a5-4ff9-af1c-d58cea9d8e68",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T15:44:46.841+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "VP Sales, EMEA",
+      "location": "Berlin | Munich | Frankfurt",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/277827a9-02b7-49ca-8590-458e93cab0e6",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T12:53:53.365+00:00"
+    },
+    {
       "company": "DuckDuckGo",
-      "title": "Senior C++ Engineer",
-      "location": "Japan (Remote) | Slovakia (Remote) | Spain (Remote) | Czechia (Remote) | Switzerland (Remote) | Estonia (Remote) | Singapore (Remote) | Slovenia (Remote) | Mexico (Remote) | Portugal (Remote) | USA (Remote) | Israel (Remote) | Kyrgyzstan (Remote) | Bulgaria (Remote) | Austria (Remote) | Iceland (Remote) | Croatia (Remote) | Hungary (Remote) | Ireland (Remote) | Canada (Remote) | South Africa (Remote) | Brazil (Remote) | Greece (Remote) | Mauritius (Remote) | UK (Remote) | Romania (Remote) | Cyprus (Remote) | Malta (Remote) | Latvia (Remote) | Argentina (Remote) | Bosnia and Herzegovina (Remote) | Poland (Remote) | Uruguay (Remote)",
+      "title": "Senior Strategic Finance Manager",
+      "location": "USA (Remote) | Canada (Remote)",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/duck-duck-go/0d35215d-e067-4713-83bc-2bec485cca20",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T15:26:49.170+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Account Management Lead - UK/I",
+      "location": "United Kingdom | London",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/8f37f4e5-83f8-4e7d-b3b6-b5b406bf4eb9",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-06T17:57:31.231+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Account Manager - India ",
+      "location": "India",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/a571b8e4-8176-4e31-aab6-2287ee810236",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T05:18:56.169+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Accounts Payable Specialist (Poland)",
+      "location": "Poland",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/e7b83599-1b70-4830-85da-7132b99a3b57",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T09:01:31.088+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Adoption Strategist - APAC",
+      "location": "Singapore",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/8d25dd85-5b50-4dfa-b410-273b1ddd437c",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T11:28:25.123+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "B2B Growth Marketer - Benelux",
+      "location": "Netherlands",
+      "department": "Growth",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/3717c857-9f59-40fd-b9eb-7d5e507082ee",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T09:19:35.718+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Company Operations Lead",
+      "location": "London | United States | New York | United Kingdom",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/4aaebda4-53be-424c-8246-cde77ff853bb",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T17:46:56.252+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning)",
+      "location": "United Kingdom | Dublin | United States | New York | Sofia | Germany | Portugal | Poland | Madrid | Boston | Amsterdam | Bulgaria",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-07T19:11:45.370+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "location": "Ireland | Europe | United States | Poland | United Kingdom",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T10:04:28.961+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "location": "Ireland | Europe | United States | Poland | United Kingdom",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T10:03:44.600+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Studio",
+      "location": "United States | Poland | United Kingdom | Bulgaria",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/a1c86d02-e9df-4580-87e4-1333f2b83e94",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-09T09:10:26.886+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Product Manager (ElevenCreative Self-Serve)",
+      "location": "United States | Poland | United Kingdom | Netherlands",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/7389c057-3e25-4e7a-8a03-5e80f40a15a0",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T07:16:15.417+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Revenue Accountant",
+      "location": "New York | Dublin | London",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/9d731858-01bf-4d42-89e5-5912ae94cf55",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T08:29:02.194+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Safety Engineer (Backnd Leaning)",
+      "location": "United Kingdom | Dublin | Tokyo | United States | New York | Los Angeles | Poland | London | Boston | San Francisco | Washington, D.C.",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T17:46:58.808+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Safety Engineer (Data)",
+      "location": "London",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/507e390a-eaeb-4000-936e-83e3e498c760",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-12T08:10:24.401+00:00"
+    },
+    {
+      "company": "Fluxon",
+      "title": "IT Operations Specialist",
+      "location": "Hyderabad, India | Hyderabad - India",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/fluxon/jobs/4744021005",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-15T04:37:22-04:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Senior Security Engineer (Security Champion), Runtimes",
+      "location": "Milan, Italy",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/8fb34850-c2c7-48fe-9f95-b8e114977ddc",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T15:25:31.851+00:00"
+    },
+    {
+      "company": "MagicSchool AI",
+      "title": "Director, Digital Marketing",
+      "location": "Remote",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/magicschool/e7644b73-c93b-4dd4-b461-da44408c5899",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T03:26:22.316+00:00"
+    },
+    {
+      "company": "Metabase",
+      "title": "Security Engineer",
+      "location": "Global Remote Engineering remote",
       "department": "Engineering",
-      "url": "https://jobs.ashbyhq.com/duck-duck-go/af93b075-d60a-4686-abeb-5949206d2f53",
-      "board": "ashby",
+      "url": "https://jobs.lever.co/metabase/a0196239-ed3e-4bb0-9760-a52c2fcc0e21",
+      "board": "lever",
       "remote": true,
-      "posted_at": "2026-10-14T08:57:50.309+00:00"
+      "posted_at": "2026-10-14T16:49:45Z"
     },
     {
-      "company": "ElevenLabs",
-      "title": "Deployment Strategist - South Korea",
-      "location": "Korea",
-      "department": "Engineering & Product",
-      "url": "https://jobs.ashbyhq.com/elevenlabs/cfcb55a7-17ce-43b5-ad4e-2111adff393a",
-      "board": "ashby",
+      "company": "OLX",
+      "title": "Principal Product Manager, Real Estate",
+      "location": "Remote Spain, Spain Product remote",
+      "department": "Product",
+      "url": "https://jobs.eu.lever.co/olx/67821762-14a5-4ab3-bd61-224796bac263",
+      "board": "lever",
       "remote": true,
-      "posted_at": "2026-10-14T08:27:44.838+00:00"
+      "posted_at": "2026-10-12T06:42:05Z"
     },
     {
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer (Backend Leaning) - CoreMusic",
-      "location": "New York | Brazil | Paris | Poland | London | Amsterdam | Canada",
-      "department": "Engineering & Product",
-      "url": "https://jobs.ashbyhq.com/elevenlabs/a03536c8-8728-4007-aef2-460def03173e",
+      "company": "OLX",
+      "title": "Principal Product Manager, Real Estate",
+      "location": "Barcelona, Spain Product remote",
+      "department": "Product",
+      "url": "https://jobs.eu.lever.co/olx/947559b4-def0-437b-8c85-2a9bf82a33c1",
+      "board": "lever",
+      "remote": true,
+      "posted_at": "2026-10-14T10:29:26Z"
+    },
+    {
+      "company": "OLX",
+      "title": "Principal Product Manager, Real Estate",
+      "location": "Remote Poland, Poland Product remote",
+      "department": "Product",
+      "url": "https://jobs.eu.lever.co/olx/9b6c5a09-d935-4f3e-a2c5-2ed941fd4df1",
+      "board": "lever",
+      "remote": true,
+      "posted_at": "2026-10-14T10:31:14Z"
+    },
+    {
+      "company": "OLX",
+      "title": "Principal Product Manager, Real Estate",
+      "location": "Lisbon, Portugal Product remote",
+      "department": "Product",
+      "url": "https://jobs.eu.lever.co/olx/b11c5f1b-8a27-4671-9365-26550f1851c5",
+      "board": "lever",
+      "remote": true,
+      "posted_at": "2026-10-14T10:30:28Z"
+    },
+    {
+      "company": "OLX",
+      "title": "Principal Product Manager, Real Estate",
+      "location": "Remote Portugal, Portugal Product remote",
+      "department": "Product",
+      "url": "https://jobs.eu.lever.co/olx/b620084c-e36f-4725-9c07-652efc55e004",
+      "board": "lever",
+      "remote": true,
+      "posted_at": "2026-10-14T10:30:01Z"
+    },
+    {
+      "company": "OLX",
+      "title": "Бухгалтер  (Accounts Payable)",
+      "location": "Almaty, Kazakhstan Finance hybrid",
+      "department": "Finance",
+      "url": "https://jobs.eu.lever.co/olx/51a422b0-7198-4991-bb59-bd195f911334",
+      "board": "lever",
+      "remote": false,
+      "posted_at": "2026-10-14T10:21:00Z"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Gerente Comercial Farming B2B (City Owner) - Belo Horizonte",
+      "location": "Brasil | Belo Horizonte",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4355611009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-14T17:59:28-04:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Fullstack Engineer, Investigator Tools",
+      "location": "United Kingdom / Europe",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/sardine/8e9d4ba5-92f9-48f4-925d-090fd5d6e303",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-13T11:43:26.151+00:00"
+      "posted_at": "2026-10-14T22:17:38.253+00:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Fullstack Engineer, Investigator Tools",
+      "location": "Ireland",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/sardine/a29f881e-0256-4b63-91b8-ef7c9260255e",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T22:17:43.713+00:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Fullstack Engineer, Investigator Tools",
+      "location": "Europe",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/sardine/5f63898a-6d71-4d60-815d-5ae7b9d2437d",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T22:17:40.140+00:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Software Engineer - Backend",
+      "location": "India",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T17:55:01.397+00:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Strategic Account Manager",
+      "location": "Toronto, Ontario",
+      "department": "Account Management",
+      "url": "https://jobs.ashbyhq.com/sardine/92da1cab-a832-4a34-b8fc-18a5b0a675d9",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T17:43:13.295+00:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "FinOps Data Engineer ",
+      "location": "Global",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-10-14T16:54:28.658+00:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "Site Reliability Engineer",
+      "location": "Global",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/supabase/ed6cedb1-b9bf-4609-ac5c-c75c33b31bf3",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-10-15T09:15:10.373+00:00"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Harness Engineer (100% Remote, Worldwide)",
+      "location": "Copenhagen | Denmark, Copenhagen | Dominican Republic, Santo Domingo | Ecuador, Quito | Egypt, Cairo | El Salvador, San Salvador",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/vhsu1",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:05:41Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Harness Engineer (100% Remote, Worldwide)",
+      "location": "Brussels | Belgium, Brussels",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/esb3u",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:04:13Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Cairo | Egypt, Cairo",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/sd245",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:29:30Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Lisbon | Portugal, Lisbon",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/88ego",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:25:23Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/6l5e3",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:22:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Delhi | India, Delhi",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/l8ev5",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:19:16Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/n3wm7",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:17:52Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Buenos Aires | Argentina, Buenos Aires",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/6pftu",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:15:34Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Lagos | Nigeria, Lagos",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/mym5h",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:27:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Stockholm | Sweden, Stockholm",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/217uv",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:24:50Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Amsterdam | The Netherlands, Amsterdam",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/hpwgf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:24:02Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Bucharest | Romania, Bucharest",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/6bonf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:19:15Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Yerevan | Armenia, Yerevan",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/g38d4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:18:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Rome | Italy, Rome",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/2cdfb",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:17:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Islamabad | Pakistan, Islamabad",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/67h7w",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:13:04Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Bangalore | India, Bangalore | India, Delhi",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/r2gba",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:12:04Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Medellin | Colombia, Medellin | Colombia, Bogotá",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/wal6y",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:11:27Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Sao Paulo | Brazil, Sao Paulo | Brazil, Rio de Janeiro",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/tflh6",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:10:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Expansion (Digital assets expertise)",
+      "location": "Amsterdam | The Netherlands, Amsterdam",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/kccu6",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:11:45Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Expansion (Digital assets expertise)",
+      "location": "Milano | Italy, Milano",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/1sco3",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:09:40Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Expansion (Digital assets expertise)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/fe8po",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:08:56Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Expansion (Digital assets expertise)",
+      "location": "Geneve | Switzerland, Geneve",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/w6bnw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:01:26Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/2tehw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:11:38Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Lahore | Pakistan, Lahore",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/fgp3u",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:10:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Bangalore | India, Bangalore",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/l7mut",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:09:34Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Yerevan | Armenia, Yerevan",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/rvbhy",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:08:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/gt5au",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:07:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+      "location": "United Kindom | Andorra | Argentina, Buenos Aires | Armenia, Yerevan | Austria, Vienna | Bangladesh, Dhaka | Bangladesh, Chittagong | Brazil, Rio de Janeiro | Budapest, Hungary | Nigeria, Lagos | Portugal, Lisbon | Spain, Barcelona | Spain, Madrid",
+      "department": "Data",
+      "url": "https://careers.tether.io/o/335sl",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:59:25Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Warsaw | Poland, Warsaw | Portugal, Lisbon | Philippines, Manila | Philippines, Cebu | Perú, Lima | Paraguay, Asunción | Panamá, Panamá City | Pakistan, Lahore",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/4ro32",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T15:34:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Auckland | New Zealand, Auckland | New Zealand, Wellington | Nicaragua, Managua | Nigeria, Lagos | Norway, Oslo",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/bw581",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T15:31:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Helsinki | Finland, Helsinki | Georgia, Tbilisi | Germany, Berlin | Germany, Munich | Ghana, Accra | Greece, Athens | Guatemala, Guatemala City",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/s4ee2",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T15:29:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Cairo | Egypt, Cairo | El Salvador, San Salvador | Estonia, Tallinn | Ethiopia, Addis Ababa",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/2puws",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T15:16:18Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Nicosia | Cyprus, Nicosia | Czech Republic, Prague | Denmark, Copenhagen",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/kr549",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T15:10:36Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Montreal | Canada, Montreal | Canada, Ottawa | Canada, Toronto",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/r27ad",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T15:03:33Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Brasilia | Brazil, Brasilia | Brazil, Rio de Janeiro | Brazil, Sao Paulo",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/at7et",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T15:01:40Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Brussels | Belgium, Brussels",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/aeskw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T14:53:53Z"
     },
     {
       "company": "Tide",
-      "title": "Team Leader, Acquiring AR&I, Preventive Fraud, OM UK",
-      "location": "India, Hyderabad | Hyderabad",
+      "title": "Engineering Manager - Company Formation",
+      "location": "Lithuania",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8032715003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8033020003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-14T04:42:16-04:00"
+      "posted_at": "2026-10-14T09:20:11-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Engineering Manager - Company Secretariat",
+      "location": "Lithuania",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8033016003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-14T09:41:04-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Fraud Investigation Analyst UK/Europe (6 months contract)",
+      "location": "India, Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8032824003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-14T08:12:23-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Inside Sales Executive (Fintech / SME Growth)",
+      "location": "India, Delhi NCR",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8006397003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-28T01:50:03-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Principal Product Security Engineer",
+      "location": "United Kingdom | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8032941003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-14T08:11:51-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Product Sales Executive (Banking & Payments)",
+      "location": "India, Delhi NCR",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8006396003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-28T01:49:10-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Recoveries Investigation Analyst UK/Europe (6 months contract)",
+      "location": "India, Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8032797003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-14T08:07:04-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Sales Representative - International Markets",
+      "location": "India, Delhi NCR",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7727286003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-10T07:04:28-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Senior Product Analyst - Credit Products",
+      "location": "India, Bengaluru; India, Delhi NCR; India, Hyderabad | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7797294003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-15T03:53:37-04:00"
+    },
+    {
+      "company": "Vannevar",
+      "title": "Recruiting Coordinator",
+      "location": "Remote",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/vannevarlabs/jobs/5265667007",
+      "board": "greenhouse",
+      "remote": true,
+      "posted_at": "2026-10-14T12:22:25-04:00"
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Marketing Manager",
+      "location": "\">Bamako, Mali",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6127381004/",
+      "board": "generic",
+      "remote": true,
+      "posted_at": ""
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Product Relations Manager",
+      "location": "\">Kinshasa, Democratic Republic of the Congo",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6121163004/",
+      "board": "generic",
+      "remote": true,
+      "posted_at": ""
+    },
+    {
+      "company": "n8n",
+      "title": "Senior People Partner (Remote Europe)",
+      "location": "Germany | Netherlands | Berlin Office | Portugal | Austria | Ireland | Belgium | United Kingdom | Spain",
+      "department": "People",
+      "url": "https://jobs.ashbyhq.com/n8n/d3bb90c7-c247-44a4-a0b2-95ee0fb17c7c",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T10:40:52.759+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Sr Security Engineer | Remote | Europe",
+      "location": "Berlin Office | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Kosovo | Portugal | Poland | Serbia | Germany | Austria | Finland | Montenegro | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/n8n/49e569f0-503e-4e42-a1ba-7e63684e90d3",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-13T13:48:21.468+00:00"
     }
   ]
 }
