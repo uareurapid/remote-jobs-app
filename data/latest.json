@@ -1,13 +1,13 @@
 {
   "date": "2026-10-29",
-  "crawl_time_utc": "2026-10-29T08:01:58.728726+00:00",
+  "crawl_time_utc": "2026-10-29T10:31:16.410083+00:00",
   "total_companies": 67,
-  "total_jobs": 836,
+  "total_jobs": 833,
   "stats": {
     "total_found": 1522,
     "filtered_us": 0,
     "errors": 1,
-    "dropped_stale": 686
+    "dropped_stale": 689
   },
   "jobs": [
     {
@@ -129,16 +129,6 @@
       "board": "greenhouse",
       "remote": true,
       "posted_at": "2026-10-27T06:41:43-04:00"
-    },
-    {
-      "company": "Anchorage Digital",
-      "title": "Member of Client Experience, CXM",
-      "location": "Singapore Client Experience remote",
-      "department": "Client Experience",
-      "url": "https://jobs.lever.co/anchorage/b0455cc0-8c0d-4dd0-9b1c-17196d92a666",
-      "board": "lever",
-      "remote": true,
-      "posted_at": "2026-10-07T22:01:07Z"
     },
     {
       "company": "Arize AI",
@@ -659,6 +649,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-09-18T13:25:09.032+00:00"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Langfuse - Senior Cloud Infra Engineer",
+      "location": "Germany | Portugal | France | Spain | Italy | The Netherlands",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/clickhouse/cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-29T10:00:25.807+00:00"
     },
     {
       "company": "ClickHouse",
@@ -2571,6 +2571,26 @@
       "posted_at": "2026-09-21T12:27:17-04:00"
     },
     {
+      "company": "Filevine",
+      "title": "Senior Software Development Engineer in Test",
+      "location": "Bratislava Engineering hybrid",
+      "department": "Engineering",
+      "url": "https://jobs.lever.co/filevine/fc5419e5-1a2a-4b21-a54d-2aa5a8d9cef3",
+      "board": "lever",
+      "remote": false,
+      "posted_at": "2026-10-13T09:32:40Z"
+    },
+    {
+      "company": "Filevine",
+      "title": "Software Engineer",
+      "location": "Bratislava Engineering hybrid",
+      "department": "Engineering",
+      "url": "https://jobs.lever.co/filevine/21fbe868-f78e-449d-9ad0-efd5f752c383",
+      "board": "lever",
+      "remote": false,
+      "posted_at": "2026-10-12T11:19:38Z"
+    },
+    {
       "company": "Fluxon",
       "title": "IT Operations Specialist",
       "location": "Hyderabad, India | Hyderabad - India",
@@ -2689,6 +2709,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-20T09:33:17-04:00"
+    },
+    {
+      "company": "Goodnotes",
+      "title": "Senior Site Reliability Engineer ",
+      "location": "Singapore",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234388004",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-29T05:55:57-04:00"
     },
     {
       "company": "Goodnotes",
@@ -3391,6 +3421,16 @@
       "posted_at": "2026-10-14T16:49:45Z"
     },
     {
+      "company": "Natter",
+      "title": "Product Marketing Manager",
+      "location": "GMT */-3hrs",
+      "department": "Product",
+      "url": "https://jobs.ashbyhq.com/Natter/353395a3-86f8-462b-91b7-8eed0d6ef0e2",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-29T09:40:21.293+00:00"
+    },
+    {
       "company": "OLX",
       "title": "Account Manager OTOMOTO - woj. łódzkie",
       "location": "Łódź, Poland Sales remote",
@@ -3719,36 +3759,6 @@
       "board": "lever",
       "remote": true,
       "posted_at": "2026-10-08T10:06:11Z"
-    },
-    {
-      "company": "OLX",
-      "title": "Senior Group Brand & Media Director",
-      "location": "Lisbon, Portugal Marketing hybrid",
-      "department": "Marketing",
-      "url": "https://jobs.eu.lever.co/olx/56a1ca38-436a-444e-aa57-4dc0c5328639",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-09-30T14:15:46Z"
-    },
-    {
-      "company": "OLX",
-      "title": "Senior Group Brand & Media Director",
-      "location": "Warsaw, Poland Marketing hybrid",
-      "department": "Marketing",
-      "url": "https://jobs.eu.lever.co/olx/961c25a4-a4ea-4eb6-a72b-0d13fbcc3570",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-09-30T14:15:06Z"
-    },
-    {
-      "company": "OLX",
-      "title": "Senior Group Brand & Media Director",
-      "location": "Barcelona, Spain Marketing hybrid",
-      "department": "Marketing",
-      "url": "https://jobs.eu.lever.co/olx/ed4b40ba-2457-4b1a-ba4c-500d299d3026",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-09-30T14:16:32Z"
     },
     {
       "company": "OLX",
@@ -6873,12 +6883,12 @@
     {
       "company": "Tide",
       "title": "Director of Engineering, KYX",
-      "location": "Berlin, Germany | London",
+      "location": "India, Hyderabad | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8014199003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8014190003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-06T01:38:23-04:00"
+      "posted_at": "2026-10-06T00:17:57-04:00"
     },
     {
       "company": "Tide",
@@ -6893,12 +6903,12 @@
     {
       "company": "Tide",
       "title": "Director of Engineering, KYX",
-      "location": "India, Hyderabad | London",
+      "location": "Berlin, Germany | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8014190003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8014199003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-06T00:17:57-04:00"
+      "posted_at": "2026-10-06T01:38:23-04:00"
     },
     {
       "company": "Tide",
@@ -6983,16 +6993,6 @@
     {
       "company": "Tide",
       "title": "Engineering Manager, Financial Services",
-      "location": "India, Bengaluru | Bengaluru | Delhi | Hyderabad",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7997915003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-17T03:33:12-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Engineering Manager, Financial Services",
       "location": "India, Hyderabad | Bengaluru | Delhi | Hyderabad",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/7997917003",
@@ -7002,33 +7002,13 @@
     },
     {
       "company": "Tide",
-      "title": "Head of Engineering, Tide Credit Services",
-      "location": "Serbia | Lithuania",
+      "title": "Engineering Manager, Financial Services",
+      "location": "India, Bengaluru | Bengaluru | Delhi | Hyderabad",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8046430003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7997915003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-27T14:32:54-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Head of Engineering, Tide Credit Services",
-      "location": "Lithuania",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8040114003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-27T14:32:50-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Head of Engineering, Tide Credit Services",
-      "location": "Bulgaria | Lithuania",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8046423003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-27T14:32:52-04:00"
+      "posted_at": "2026-09-17T03:33:12-04:00"
     },
     {
       "company": "Tide",
@@ -7073,16 +7053,6 @@
     {
       "company": "Tide",
       "title": "Head of Product, Credit Outcome",
-      "location": "India, Delhi NCR | Hyderabad",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8047177003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-28T09:00:49-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Head of Product, Credit Outcome",
       "location": "India, Bengaluru | Hyderabad",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
@@ -7099,6 +7069,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-16T03:20:04-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Head of Product, Credit Outcome",
+      "location": "India, Delhi NCR | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8047177003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-28T09:00:49-04:00"
     },
     {
       "company": "Tide",
@@ -7273,12 +7253,12 @@
     {
       "company": "Tide",
       "title": "Site Reliability Engineering Manager",
-      "location": "Lithuania | Bulgaria | Serbia",
+      "location": "Bulgaria | Lithuania | Serbia",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-26T08:20:27-04:00"
+      "posted_at": "2026-10-26T08:14:20-04:00"
     },
     {
       "company": "Tide",
@@ -7293,12 +7273,12 @@
     {
       "company": "Tide",
       "title": "Site Reliability Engineering Manager",
-      "location": "Bulgaria | Lithuania | Serbia",
+      "location": "Lithuania | Bulgaria | Serbia",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-26T08:14:20-04:00"
+      "posted_at": "2026-10-26T08:20:27-04:00"
     },
     {
       "company": "Tide",
@@ -7313,16 +7293,6 @@
     {
       "company": "Tide",
       "title": "Staff Mobile Engineer",
-      "location": "Bulgaria | Beograd",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7996938003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-06T11:37:21-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Staff Mobile Engineer",
       "location": "Lithuania | Beograd",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8014654003",
@@ -7332,13 +7302,13 @@
     },
     {
       "company": "Tide",
-      "title": "Staff Platform Engineer",
-      "location": "Lithuania | Sofia",
+      "title": "Staff Mobile Engineer",
+      "location": "Bulgaria | Beograd",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8039814003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7996938003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-21T02:46:15-04:00"
+      "posted_at": "2026-10-06T11:37:21-04:00"
     },
     {
       "company": "Tide",
@@ -7349,6 +7319,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-21T02:44:03-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Staff Platform Engineer",
+      "location": "Lithuania | Sofia",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8039814003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-21T02:46:15-04:00"
     },
     {
       "company": "Tide",
@@ -7393,12 +7373,12 @@
     {
       "company": "Tide",
       "title": "VP Engineering, Ongoing Monitoring",
-      "location": "India, Hyderabad | London",
+      "location": "Berlin, Germany | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-09-14T05:43:54-04:00"
+      "posted_at": "2026-09-14T05:49:08-04:00"
     },
     {
       "company": "Tide",
@@ -7413,12 +7393,12 @@
     {
       "company": "Tide",
       "title": "VP Engineering, Ongoing Monitoring",
-      "location": "Berlin, Germany | London",
+      "location": "India, Hyderabad | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-09-14T05:49:08-04:00"
+      "posted_at": "2026-09-14T05:43:54-04:00"
     },
     {
       "company": "Vannevar",
@@ -7646,16 +7626,6 @@
       "location": "\">Niamey, Niger",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6228798004/",
-      "board": "generic",
-      "remote": false,
-      "posted_at": ""
-    },
-    {
-      "company": "Wave Mobile Money",
-      "title": "Customer Support Representative",
-      "location": "\">Cameroon (CM)",
-      "department": "",
-      "url": "https://www.wave.com/en/careers/job/6194388004/",
       "board": "generic",
       "remote": false,
       "posted_at": ""
@@ -8133,7 +8103,7 @@
     {
       "company": "Wave Mobile Money",
       "title": "Support Group Lead",
-      "location": "\">Dakar, Senegal",
+      "location": "\">Cameroon (CM)",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6192751004/",
       "board": "generic",
@@ -8143,7 +8113,7 @@
     {
       "company": "Wave Mobile Money",
       "title": "Support Group Lead",
-      "location": "\">Abidjan, Côte d&#39;Ivoire",
+      "location": "\">Dakar, Senegal",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6211364004/",
       "board": "generic",
@@ -8153,7 +8123,7 @@
     {
       "company": "Wave Mobile Money",
       "title": "Support Quality &amp; Training Lead",
-      "location": "\">Niamey, Niger",
+      "location": "\">Abidjan, Côte d&#39;Ivoire",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6207477004/",
       "board": "generic",
