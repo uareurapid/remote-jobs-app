@@ -1,87 +1,1697 @@
 {
-  "date": "2026-10-29",
-  "crawl_time_utc": "2026-10-29T10:31:16.410083+00:00",
-  "total_removed": 8,
+  "date": "2026-10-30",
+  "crawl_time_utc": "2026-10-30T11:14:55.686319+00:00",
+  "total_removed": 169,
   "jobs": [
     {
-      "company": "Anchorage Digital",
-      "title": "Member of Client Experience, CXM",
-      "location": "Singapore Client Experience remote",
-      "department": "Client Experience",
-      "url": "https://jobs.lever.co/anchorage/b0455cc0-8c0d-4dd0-9b1c-17196d92a666",
+      "company": "Attio",
+      "title": "Technical Support Specialist ",
+      "location": "Australia",
+      "department": "GTM",
+      "url": "https://jobs.ashbyhq.com/attio/285f98e6-0b65-4688-b381-8ab6b7cff1ca",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-28T15:56:41.929+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Revenue Enablement Manager - EMEA",
+      "location": "Europe | London",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/595a2d50-46a5-4ff9-af1c-d58cea9d8e68",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T15:44:46.841+00:00"
+    },
+    {
+      "company": "DuckDuckGo",
+      "title": "Senior Product Designer, Design Systems ",
+      "location": "Remote",
+      "department": "Design",
+      "url": "https://jobs.ashbyhq.com/duck-duck-go/46757e0c-981c-4925-b007-b6f1829ae1be",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-01T17:55:27.006+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Account Manager - LATAM",
+      "location": "Mexico | Colombia | Argentina",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/cdcf48bf-b6cf-41ce-88ee-34674768fb0d",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-29T07:44:01.176+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Chief of Staff to Head of Talent",
+      "location": "United States | Ireland | United Kingdom | Canada",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/22034ea4-b563-425f-b5d2-8a113e6d172d",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-16T15:51:42.529+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Equity Administrator",
+      "location": "New York | Dublin | London",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/3e9f8e45-cd55-4fb9-9452-0ebbd6e15de6",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-13T16:59:01.323+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "FP&A Lead",
+      "location": "United Kingdom | Belgium | Poland | France",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/eec0ee0e-ad68-47af-a0a8-8d2191aee4ba",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-13T17:27:05.977+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Finance Systems Lead",
+      "location": "United Kingdom | Belgium | Poland | France",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/a435a526-e2b3-4fcf-a732-0e70864178bb",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-13T17:35:27.405+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Revenue Accountant",
+      "location": "New York | Dublin | London",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/9d731858-01bf-4d42-89e5-5912ae94cf55",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T08:29:02.194+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Senior Accountant",
+      "location": "Poland",
+      "department": "Finance",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/e7b83599-1b70-4830-85da-7132b99a3b57",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T09:01:31.088+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Administrative Assistant-EMEA & APJ",
+      "location": "Bangalore, India",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/ed329e70-914f-486f-9143-b9f19b22e5fe",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-16T06:05:59.346+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Field Marketing Manager",
+      "location": "New Delhi, India | Mumbai, India",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/9cfb2d78-8216-4206-b007-29774cd23e34",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T04:28:10.548+00:00"
+    },
+    {
+      "company": "OLX",
+      "title": "Junior Site Reliability Engineer",
+      "location": "Portugal Engineering remote",
+      "department": "Engineering",
+      "url": "https://jobs.eu.lever.co/olx/d4792f59-851d-40be-94cf-aee3060eb86b",
       "board": "lever",
       "remote": true,
-      "posted_at": "2026-10-07T22:01:07Z"
+      "posted_at": "2026-10-26T12:27:42Z"
     },
     {
       "company": "OLX",
-      "title": "Senior Group Brand & Media Director",
-      "location": "Lisbon, Portugal Marketing hybrid",
-      "department": "Marketing",
-      "url": "https://jobs.eu.lever.co/olx/56a1ca38-436a-444e-aa57-4dc0c5328639",
+      "title": "Senior Design System Designer",
+      "location": "Remote Spain, Spain Product remote",
+      "department": "Product",
+      "url": "https://jobs.eu.lever.co/olx/a266bdf7-de7e-4310-ae1e-96b317bd939c",
       "board": "lever",
-      "remote": false,
-      "posted_at": "2026-09-30T14:15:46Z"
+      "remote": true,
+      "posted_at": "2026-10-08T10:06:11Z"
     },
     {
-      "company": "OLX",
-      "title": "Senior Group Brand & Media Director",
-      "location": "Warsaw, Poland Marketing hybrid",
-      "department": "Marketing",
-      "url": "https://jobs.eu.lever.co/olx/961c25a4-a4ea-4eb6-a72b-0d13fbcc3570",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-09-30T14:15:06Z"
+      "company": "Sardine",
+      "title": "Solutions Architect, Integrations (MENA)",
+      "location": "Dubai, United Arab Emirates",
+      "department": "Integrations",
+      "url": "https://jobs.ashbyhq.com/sardine/b5c94511-a534-4a9c-8b11-7dbf19f0fb22",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-10-15T17:17:31.371+00:00"
     },
     {
-      "company": "OLX",
-      "title": "Senior Group Brand & Media Director",
-      "location": "Barcelona, Spain Marketing hybrid",
+      "company": "Tether",
+      "title": "AI Filmmaker (100% Remote Worldwide)",
+      "location": "Buenos Aires | Argentina, Buenos Aires | Albania, Tiranë | Andorra | Armenia, Yerevan | Austria, Vienna | Belgium | Brazil, Sao Paulo | Budapest, Hungary | Bulgaria, Sofia | Colombia, Medellin | Costa Rica, San Jose | Croatia, Zagreb | Cyprus, Nicosia | Czech Republic, Prague | Denmark, Copenhagen | Estonia, Tallinn | Georgia, Tbilisi | Greece, Athens | Ireland, Dublin | Israel, Tel Aviv | Italy, Como | Italy, Milano | Italy, Rome | Mexico, Mexico City | Malta, Sliema | Montenegro, Podgorica | Poland, Warsaw | Portugal, Lisbon | Romania, Bucharest | Serbia, Belgrade | South Africa, Cape Town | Spain, Barcelona | Sweden, Stockholm | Switzerland, Berne | Switzerland, Chiasso | Switzerland, Lugano | The Netherlands, Amsterdam | Turkiye, Istambul | United Arab Emirates, Abu Dhabi | United Arab Emirates, Dubai | United Kingdom, London | Uruguay, Montevideo",
       "department": "Marketing",
-      "url": "https://jobs.eu.lever.co/olx/ed4b40ba-2457-4b1a-ba4c-500d299d3026",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-09-30T14:16:32Z"
+      "url": "https://careers.tether.io/o/r6ktl",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-13T03:34:32Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Harness Engineer (100% Remote, Worldwide)",
+      "location": "Copenhagen | Denmark, Copenhagen | Dominican Republic, Santo Domingo | Ecuador, Quito | Egypt, Cairo | El Salvador, San Salvador",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/vhsu1",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:05:41Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Harness Engineer (100% Remote, Worldwide)",
+      "location": "Brussels | Belgium, Brussels",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/esb3u",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:04:13Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Research Engineer (Kernel & Inference Optimization) - 100% Remote Worldwide",
+      "location": "Andorra la Vella | Andorra | Argentina, Buenos Aires | Brazil, Brasilia | Brazil, Rio de Janeiro | Spain, Barcelona | Spain, Madrid | Italy, Milano | Italy, Rome | United Arab Emirates, Abu Dhabi | United Kingdom, London | Switzerland, Lugano | Poland, Warsaw | The Netherlands, Amsterdam | Portugal, Lisbon | Ireland, Dublin | Romania, Bucharest | India, Bangalore | Malaysia, Kuala Lumpur",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/masy4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-28T17:17:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Research Engineer (Model Compression & Quantization)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/sbe22",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-12T09:08:42Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Technical Product Manager (QVAC) (100% remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/w2mnk",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T20:37:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Technical Product Manager (QVAC) (100% remote)",
+      "location": "Dublin | Ireland, Dublin",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/cmw1g",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T20:34:04Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Technical Product Manager (QVAC) (100% remote)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/bhb9m",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T20:31:34Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Technical Product Manager (QVAC) (100% remote)",
+      "location": "Lisbon | Portugal, Lisbon",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/479hm",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T20:19:21Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Technical Product Manager (QVAC) (100% remote)",
+      "location": "Barcelona | Spain, Barcelona | Spain, Madrid",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/d6h99",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T20:17:55Z"
+    },
+    {
+      "company": "Tether",
+      "title": "AI Technical Product Manager (QVAC) (100% remote)",
+      "location": "London | United Kingdom, London",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/vck26",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T20:12:52Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Cairo | Egypt, Cairo",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/sd245",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:29:30Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Lisbon | Portugal, Lisbon",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/88ego",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:25:23Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/6l5e3",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:22:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Delhi | India, Delhi",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/l8ev5",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:19:16Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/n3wm7",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:17:52Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "location": "Buenos Aires | Argentina, Buenos Aires",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/6pftu",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T18:15:34Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Blockchain Investigator and Law Enforcement Liaison - NZ",
+      "location": "Auckland | New Zealand, Auckland",
+      "department": "Compliance",
+      "url": "https://careers.tether.io/o/l24tc",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-24T13:42:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Corporate Development Portfolio Manager ( Fintech & Digital assets)",
+      "location": "Geneve | Switzerland, Geneve",
+      "department": "",
+      "url": "https://careers.tether.io/o/k8tl3",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-12T14:59:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Corporate offsites and travel manager (100% REMOTE)",
+      "location": "Stockholm | Sweden, Stockholm",
+      "department": "",
+      "url": "https://careers.tether.io/o/ntp5f",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-28T18:48:11Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Corporate offsites and travel manager (100% REMOTE)",
+      "location": "Como | Italy, Como | Italy, Milano",
+      "department": "",
+      "url": "https://careers.tether.io/o/socld",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-28T18:46:20Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Corporate offsites and travel manager (100% REMOTE)",
+      "location": "Barcelona | Spain, Barcelona | Spain, Madrid",
+      "department": "",
+      "url": "https://careers.tether.io/o/g711r",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-28T18:43:21Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Credit Lead (Underwriter), Institutional Lending & Liquidity",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Finance",
+      "url": "https://careers.tether.io/o/13kdd",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T09:59:42Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Credit Lead (Underwriter)-fintech & payments expertise",
+      "location": "Geneve | Switzerland, Geneve",
+      "department": "Finance",
+      "url": "https://careers.tether.io/o/4woo9",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T10:01:58Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Credit Lead (Underwriter)-fintech & payments expertise",
+      "location": "London | United Kingdom, London",
+      "department": "Finance",
+      "url": "https://careers.tether.io/o/ml2bn",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T08:57:54Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "Dubai | United Arab Emirates, Dubai | Switzerland, Lugano",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/7mdcf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T12:07:13Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/86ysl",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T12:02:42Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "Rome | Italy, Rome",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/5r3pc",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T12:01:28Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "Dublin | Ireland, Dublin",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/v4wme",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T12:00:26Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/298r6",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:58:25Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "Bucharest | Romania, Bucharest",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/27n3y",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:59:05Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "London | United Kingdom, London",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/8at3c",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:57:09Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Developer Productivity Engineer (100% Remote)",
+      "location": "Lisbon | Portugal, Lisbon",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/ybgbh",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:56:13Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Amsterdam | The Netherlands, Amsterdam",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/nfauv",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T14:34:40Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "London | United Kingdom, London",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/s5hnw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T14:22:29Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Dublin | Ireland, Dublin",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/hbmpn",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T14:33:48Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Warsaw | Poland, Warsaw",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/p9w7d",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T14:34:12Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Rome | Italy, Rome",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/po3l3",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T14:28:24Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/41har",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T14:29:10Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Brussels | Belgium, Brussels",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/dwkne",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T14:29:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Rome | Italy, Rome | Italy, Milano | Italy, Como | Germany, Berlin | Finland, Helsinki | France, Paris",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/v7sf6",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-25T18:09:06Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Oslo | Norway, Oslo | Nigeria, Lagos | Portugal, Lisbon | Poland, Warsaw",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/tpvdy",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-25T18:07:20Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Edinburgh | United Kingdom, Scotland | United Kingdom, London | United Kingdom, Manchester | United Kindom",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/dkt5r",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-25T18:04:54Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Brussels | Belgium, Brussels",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/krfdo",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-25T18:11:04Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Event Design Coordinator (Remote / Europe)",
+      "location": "Amsterdam | The Netherlands, Amsterdam | Switzerland, Lugano | Switzerland, Lausanne | Switzerland, Geneve | Switzerland, Chiasso | Switzerland, Berne | Sweden, Stockholm",
+      "department": "Marketing",
+      "url": "https://careers.tether.io/o/8tmvh",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-25T18:03:46Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Expansion Manager - Cote d’Ivoire",
+      "location": "Yamoussoukro | Cote d'Ivoire, Yamoussoukro",
+      "department": "",
+      "url": "https://careers.tether.io/o/nbsf8",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-29T08:40:18Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Lagos | Nigeria, Lagos",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/mym5h",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:27:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Stockholm | Sweden, Stockholm",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/217uv",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:24:50Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Amsterdam | The Netherlands, Amsterdam",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/hpwgf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:24:02Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Bucharest | Romania, Bucharest",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/6bonf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:19:15Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Yerevan | Armenia, Yerevan",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/g38d4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:18:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Rome | Italy, Rome",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/2cdfb",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:17:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Islamabad | Pakistan, Islamabad",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/67h7w",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:13:04Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Bangalore | India, Bangalore | India, Delhi",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/r2gba",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:12:04Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Medellin | Colombia, Medellin | Colombia, Bogotá",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/wal6y",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:11:27Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer",
+      "location": "Sao Paulo | Brazil, Sao Paulo | Brazil, Rio de Janeiro",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/tflh6",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:10:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer (100% remote - Worldwide)",
+      "location": "Tiranë | Albania, Tiranë | Andorra | Argentina, Buenos Aires | Armenia, Yerevan | Belgium | Brazil, Sao Paulo | Budapest, Hungary | Bulgaria, Sofia | Colombia, Bogotá | Croatia, Zagreb | Czech Republic, Prague | Denmark, Copenhagen | Egypt, Cairo | Georgia, Tbilisi | Greece, Athens | India, Bangalore | Ireland, Dublin | Italy, Rome | Luxemburg | Malta, Sliema | Montenegro, Podgorica | Nigeria, Lagos | Norway, Oslo | Pakistan, Islamabad | Poland, Warsaw | Portugal, Lisbon | Romania, Bucharest | Serbia, Belgrade | Spain, Barcelona | Sweden, Stockholm | Switzerland, Berne | Tanzania, Dodoma | United Arab Emirates, Abu Dhabi | United Kingdom, London",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/l9vrf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-12T14:19:22Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Desktop Engineer (Internal)",
+      "location": "Tiranë | Albania, Tiranë | Andorra | Argentina, Buenos Aires | Armenia, Yerevan | Belgium | Brazil, Sao Paulo | Budapest, Hungary | Bulgaria, Sofia | Colombia, Bogotá | Croatia, Zagreb | Czech Republic, Prague | Denmark, Copenhagen | Egypt, Cairo | Georgia, Tbilisi | Greece, Athens | India, Bangalore | Ireland, Dublin | Italy, Rome | Luxemburg | Malta, Sliema | Montenegro, Podgorica | Nigeria, Lagos | Norway, Oslo | Pakistan, Islamabad | Poland, Warsaw | Portugal, Lisbon | Romania, Bucharest | Serbia, Belgrade | Spain, Barcelona | Sweden, Stockholm | Switzerland, Berne | Tanzania, Dodoma | United Arab Emirates, Abu Dhabi | United Kingdom, London",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/o9sen",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-12T14:20:25Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Frontend Software Engineer (100% Remote - worldwide)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/kvg5w",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-09-23T11:38:05Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/krd52",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:36:50Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Brussels | Belgium",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/16wnl",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:35:41Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Amsterdam | The Netherlands, Amsterdam",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/67118",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:35:08Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Dublin | Ireland, Dublin",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/py7fo",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:36:15Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Lisbon | Portugal, Lisbon",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/r6buo",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:37:18Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Rome | Italy, Rome",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/1wrsp",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:33:24Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Warsaw | Poland, Warsaw",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/ad8ew",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:33:54Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "Barcelona | Spain, Barcelona",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/13t24",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:32:37Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "location": "United Kindom",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/mbt3g",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T11:30:25Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of AI Expansion",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/ar1ro",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T12:40:07Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of AI Expansion",
+      "location": "Barcelona | Spain, Barcelona",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/ew3kd",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T13:27:13Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of AI Expansion",
+      "location": "Milano | Italy, Milano",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/slp14",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T13:25:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of AI Expansion",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/2sn5g",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T11:28:23Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of AI Expansion",
+      "location": "London | United Kingdom, London",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/1yd3a",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-01T11:16:45Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Expansion (Digital assets expertise)",
+      "location": "Amsterdam | The Netherlands, Amsterdam",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/kccu6",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:11:45Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Expansion (Digital assets expertise)",
+      "location": "Milano | Italy, Milano",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/1sco3",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:09:40Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Partnerships & Expansion (Digital assets expertise)",
+      "location": "London | United Kingdom, London",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/vlkd5",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T12:47:57Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Partnerships & Expansion (Digital assets expertise)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/fe8po",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:08:56Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Financial Infrastructure Partnerships & Expansion (Digital assets expertise)",
+      "location": "Geneve | Switzerland, Geneve",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/w6bnw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:01:26Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Global Events and Travel (100% REMOTE)",
+      "location": "Barcelona | Spain, Barcelona | Spain, Madrid",
+      "department": "",
+      "url": "https://careers.tether.io/o/es1k7",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T14:19:35Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Global Events and Travel (100% REMOTE)",
+      "location": "Como | Italy, Como | Italy, Milano | Italy, Rome",
+      "department": "",
+      "url": "https://careers.tether.io/o/c65h3",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-15T14:18:18Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Regulatory Affairs-Europe ( Digital Assets & Fintech exposure)",
+      "location": "Brussels | Belgium, Brussels",
+      "department": "Legal",
+      "url": "https://careers.tether.io/o/gkaf2",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-24T12:38:12Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Underwriting - Digital Asset Financing",
+      "location": "Rome | Italy, Rome",
+      "department": "",
+      "url": "https://careers.tether.io/o/yvth4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-22T07:17:34Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Underwriting - Digital Asset Financing",
+      "location": "Munich | Germany, Munich",
+      "department": "",
+      "url": "https://careers.tether.io/o/hhe7y",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-22T07:16:05Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Underwriting - Digital Asset Financing",
+      "location": "Luxemburg",
+      "department": "",
+      "url": "https://careers.tether.io/o/h6coc",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-22T07:14:46Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Underwriting - Digital Asset Financing",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "",
+      "url": "https://careers.tether.io/o/reynp",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-22T07:13:18Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Head of Underwriting - Digital Asset Financing",
+      "location": "United Kindom",
+      "department": "",
+      "url": "https://careers.tether.io/o/pl7lv",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-22T07:11:35Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Junior Project Manager (Keet P2P) (100% remote)",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/7dh78",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-28T13:38:10Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Junior Project Manager (Keet P2P) (100% remote)",
+      "location": "San Salvador | El Salvador, San Salvador",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/g8rdg",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T22:22:15Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Junior Project Manager (Keet P2P) (100% remote)",
+      "location": "Bogotá | Colombia, Bogotá",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/ycylw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T22:20:48Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Junior Project Manager (Keet P2P) (100% remote)",
+      "location": "Sao Paulo | Brazil, Sao Paulo",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/n95vh",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T22:19:31Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Junior Project Manager (Keet P2P) (100% remote)",
+      "location": "Santiago de Chile | Chile, Santiago de Chile",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/6tayt",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T22:18:32Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Junior Project Manager (Keet P2P) (100% remote)",
+      "location": "Montevideo | Uruguay, Montevideo",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/f7gu1",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T22:17:25Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Junior Project Manager (Keet P2P) (100% remote)",
+      "location": "Buenos Aires | Argentina, Buenos Aires",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/ny738",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T22:12:59Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Legal Operations Assistant",
+      "location": "San Salvador | El Salvador, San Salvador",
+      "department": "Legal",
+      "url": "https://careers.tether.io/o/1v3et",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T13:42:49Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/2tehw",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:11:38Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Lahore | Pakistan, Lahore",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/fgp3u",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:10:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Bangalore | India, Bangalore",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/l7mut",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:09:34Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Yerevan | Armenia, Yerevan",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/rvbhy",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:08:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/gt5au",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T19:07:47Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+      "location": "United Kindom | Andorra | Argentina, Buenos Aires | Armenia, Yerevan | Austria, Vienna | Bangladesh, Dhaka | Bangladesh, Chittagong | Brazil, Rio de Janeiro | Budapest, Hungary | Nigeria, Lagos | Portugal, Lisbon | Spain, Barcelona | Spain, Madrid",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/335sl",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T13:59:25Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/luhr4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T21:49:44Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "location": "Dublin | Ireland, Dublin",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/vv71g",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T21:47:46Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/5fd3n",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T21:44:39Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "location": "Lisbon | Portugal, Lisbon",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/9wn7p",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T21:42:16Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "location": "Madrid | Spain, Madrid",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/hflo9",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T21:41:10Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "location": "Delhi | India, Delhi",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/a5db4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T21:20:38Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "location": "London | United Kingdom, London",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/grhft",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-09T21:18:21Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Tel Aviv | Israel, Tel Aviv | Italy, Como | Italy, Milano | Italy, Rome",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/nflu4",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-20T16:28:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Copenhagen | Denmark, Copenhagen | Egypt, Cairo | Finland, Helsinki",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/nt29e",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-20T16:27:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Montreal | Canada, Montreal | Canada, Ottawa | Canada, Toronto",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/arld8",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-20T16:23:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Yerevan | Armenia, Yerevan | Australia, Brisbane | Australia, Melbourne | Australia, Sydney | Austria, Vienna",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/9ec1s",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-20T16:21:30Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Andorra la Vella | Andorra | Albania, Tiranë | Cote d'Ivoire, Yamoussoukro",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/cpghp",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-20T16:19:33Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Athens | Greece, Athens | India, Bangalore | India, Chennai | India, Delhi | India, Gurgaon | India, Hyderabad | India, Pune",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/3t3pf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-08T17:42:52Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Copenhagen | Denmark, Copenhagen | Croatia, Zagreb | Cyprus, Nicosia | Czech Republic, Prague",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/gp6rc",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-08T17:39:39Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Montreal | Canada, Montreal | Canada, Ottawa | Canada, Toronto",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/bafob",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-08T17:36:28Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Brussels | Belgium, Brussels | Brazil, Brasilia | Brazil, Rio de Janeiro | Brazil, Sao Paulo | Budapest, Hungary",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/5496t",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-08T17:08:24Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Buenos Aires | Argentina, Buenos Aires | Armenia, Yerevan | Australia, Brisbane",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/4s5sv",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-08T17:03:28Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+      "location": "Stockholm | Sweden, Stockholm | Austria, Vienna | Switzerland, Lugano",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/m1yua",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-07T16:48:13Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Manager On-Ramp & Swap (100% remote)",
+      "location": "Lahore | Pakistan, Lahore",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/2a59w",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T16:22:06Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Manager On-Ramp & Swap (100% remote)",
+      "location": "Bangalore | India, Bangalore",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/5ggn9",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T16:21:51Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Manager On-Ramp & Swap (100% remote)",
+      "location": "Yerevan | Armenia, Yerevan",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/pdv9n",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T16:21:13Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Manager On-Ramp & Swap (100% remote)",
+      "location": "Buenos Aires | Argentina, Buenos Aires",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/g1r5c",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T16:21:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Manager On-Ramp & Swap (100% remote)",
+      "location": "Madrid | Spain, Madrid | Spain, Barcelona",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/tmm8g",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T16:20:52Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Manager On-Ramp & Swap (100% remote)",
+      "location": "United Kindom",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/4u27m",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T16:18:15Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Product Manager On-Ramp & Swap (100% remote)",
+      "location": "Lugano | Switzerland, Lugano | Switzerland, Lausanne | Switzerland, Geneve | Switzerland, Chiasso | Switzerland, Berne",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/n3b3n",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-06T16:19:50Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Regulatory Affairs & licensing Expert (Thailand Lead)",
+      "location": "Bangkok | Thailand, Bangkok",
+      "department": "Regulatory Affairs and Licensing",
+      "url": "https://careers.tether.io/o/fmoc1",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-14T16:30:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Bangalore | India, Bangalore | India, Chennai | India, Delhi | India, Gurgaon | India, Hyderabad | India, Pune",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/ft5f1",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-26T15:18:28Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Amsterdam | The Netherlands, Amsterdam | Thailand, Bangkok",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/rnlby",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-26T15:15:59Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Edinburgh | United Kingdom, Scotland | United Kingdom, Manchester | United Kingdom, London | United Kindom",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/3vf49",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-26T15:11:12Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Dubai | United Arab Emirates, Dubai | United Arab Emirates, Abu Dhabi | Turkiye, Istambul | Tokio",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/rahao",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-26T15:13:40Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Ho Chi Minh City | Vietnam, Ho Chi Minh | Vietnam, Hanoi | Venezuela, Caracas",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/kpvgs",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-26T15:09:42Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+      "location": "Brussels | Belgium, Brussels | Belize, Belize",
+      "department": "Engineering",
+      "url": "https://careers.tether.io/o/3378n",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-16T12:28:24Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Warsaw | Poland, Warsaw",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/wkf28",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:42:09Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Dubai | United Arab Emirates, Dubai",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/g6fsn",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:41:17Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Bangalore | India, Bangalore",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/fls7g",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:41:03Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/paua2",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:40:12Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Lisbon | Portugal, Lisbon",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/vd2mr",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:39:55Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Barcelona | Spain, Barcelona | Spain, Madrid",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/nh4ck",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:39:43Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Prague | Czech Republic, Prague",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/ncure",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:39:27Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "Buenos Aires | Argentina, Buenos Aires",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/c44cf",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:38:59Z"
+    },
+    {
+      "company": "Tether",
+      "title": "Senior Technical Product Manager - Keet (100% Remote)",
+      "location": "United Kindom",
+      "department": "Product​",
+      "url": "https://careers.tether.io/o/h85la",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T17:37:37Z"
+    },
+    {
+      "company": "Tether",
+      "title": "VP of Tech Expansion (100% REMOTE)",
+      "location": "Singapore",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/lt4bv",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T14:49:53Z"
+    },
+    {
+      "company": "Tether",
+      "title": "VP of Tech Expansion (100% REMOTE)",
+      "location": "Barcelona | Spain, Barcelona",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/2shld",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T14:48:46Z"
+    },
+    {
+      "company": "Tether",
+      "title": "VP of Tech Expansion (100% REMOTE)",
+      "location": "Lugano | Switzerland, Lugano",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/8mdn2",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T14:47:32Z"
+    },
+    {
+      "company": "Tether",
+      "title": "VP of Tech Expansion (100% REMOTE)",
+      "location": "London | United Kingdom, London",
+      "department": "Expansion",
+      "url": "https://careers.tether.io/o/v6v46",
+      "board": "recruitee",
+      "remote": true,
+      "posted_at": "2026-10-05T14:44:58Z"
     },
     {
       "company": "Tide",
-      "title": "Head of Engineering, Tide Credit Services",
-      "location": "Serbia | Lithuania",
+      "title": "Engineering Manager, Financial Services",
+      "location": "India, Delhi NCR | Bengaluru | Delhi | Hyderabad",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8046430003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7997916003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-27T14:32:54-04:00"
+      "posted_at": "2026-09-17T03:34:52-04:00"
     },
     {
       "company": "Tide",
-      "title": "Head of Engineering, Tide Credit Services",
-      "location": "Lithuania",
+      "title": "Engineering Manager, Financial Services",
+      "location": "India, Hyderabad | Bengaluru | Delhi | Hyderabad",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8040114003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7997917003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-27T14:32:50-04:00"
+      "posted_at": "2026-09-18T00:40:16-04:00"
     },
     {
       "company": "Tide",
-      "title": "Head of Engineering, Tide Credit Services",
-      "location": "Bulgaria | Lithuania",
+      "title": "Engineering Manager, Financial Services",
+      "location": "India, Bengaluru | Bengaluru | Delhi | Hyderabad",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8046423003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7997915003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-27T14:32:52-04:00"
+      "posted_at": "2026-09-17T03:33:12-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Lead Country Commercial Manager for Payments UK",
+      "location": "United Kingdom | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7993817003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-14T04:27:56-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "VP Engineering, Ongoing Monitoring",
+      "location": "Berlin, Germany | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-14T05:49:08-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "VP Engineering, Ongoing Monitoring",
+      "location": "United Kingdom | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7993879003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-14T05:20:03-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "VP Engineering, Ongoing Monitoring",
+      "location": "India, Hyderabad | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-14T05:43:54-04:00"
     },
     {
       "company": "Wave Mobile Money",
-      "title": "Customer Support Representative",
-      "location": "\">Cameroon (CM)",
+      "title": "People Operations Associate",
+      "location": "\">Dakar, Senegal",
       "department": "",
-      "url": "https://www.wave.com/en/careers/job/6194388004/",
+      "url": "https://www.wave.com/en/careers/job/6115028004/",
       "board": "generic",
-      "remote": false,
+      "remote": true,
       "posted_at": ""
+    },
+    {
+      "company": "n8n",
+      "title": "Enterprise Account Executive - Northern Europe",
+      "location": "London Office | Ireland | United Kingdom",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/b4b51954-9927-4e8c-9529-cf79739245f8",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-30T08:30:33.406+00:00"
     }
   ]
 }
