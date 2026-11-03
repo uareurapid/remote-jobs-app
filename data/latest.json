@@ -1,13 +1,13 @@
 {
   "date": "2026-11-03",
-  "crawl_time_utc": "2026-11-03T10:33:00.718254+00:00",
+  "crawl_time_utc": "2026-11-03T10:42:11.532440+00:00",
   "total_companies": 67,
-  "total_jobs": 670,
+  "total_jobs": 668,
   "stats": {
-    "total_found": 1284,
+    "total_found": 1270,
     "filtered_us": 0,
-    "errors": 0,
-    "dropped_stale": 614
+    "errors": 1,
+    "dropped_stale": 602
   },
   "jobs": [
     {
@@ -2449,26 +2449,6 @@
       "board": "greenhouse",
       "remote": true,
       "posted_at": "2026-09-21T12:27:17-04:00"
-    },
-    {
-      "company": "Filevine",
-      "title": "Senior Software Development Engineer in Test",
-      "location": "Bratislava Engineering hybrid",
-      "department": "Engineering",
-      "url": "https://jobs.lever.co/filevine/fc5419e5-1a2a-4b21-a54d-2aa5a8d9cef3",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-10-13T09:32:40Z"
-    },
-    {
-      "company": "Filevine",
-      "title": "Software Engineer",
-      "location": "Bratislava Engineering hybrid",
-      "department": "Engineering",
-      "url": "https://jobs.lever.co/filevine/21fbe868-f78e-449d-9ad0-efd5f752c383",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-10-12T11:19:38Z"
     },
     {
       "company": "Fluxon",
