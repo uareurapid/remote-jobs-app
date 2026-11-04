@@ -1,27 +1,167 @@
 {
-  "date": "2026-11-03",
-  "crawl_time_utc": "2026-11-03T10:42:11.532440+00:00",
-  "total_removed": 2,
+  "date": "2026-11-04",
+  "crawl_time_utc": "2026-11-04T10:40:58.077794+00:00",
+  "total_removed": 16,
   "jobs": [
     {
-      "company": "Filevine",
-      "title": "Senior Software Development Engineer in Test",
-      "location": "Bratislava Engineering hybrid",
+      "company": "ClickHouse",
+      "title": "Head of Marketing, Langfuse",
+      "location": "San Francisco | Germany | New York | The Netherlands",
       "department": "Engineering",
-      "url": "https://jobs.lever.co/filevine/fc5419e5-1a2a-4b21-a54d-2aa5a8d9cef3",
-      "board": "lever",
-      "remote": false,
-      "posted_at": "2026-10-13T09:32:40Z"
+      "url": "https://jobs.ashbyhq.com/clickhouse/5d287e14-c3fe-4442-8924-bcff052e7244",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-18T19:25:12.751+00:00"
     },
     {
-      "company": "Filevine",
-      "title": "Software Engineer",
-      "location": "Bratislava Engineering hybrid",
+      "company": "ClickHouse",
+      "title": "Langfuse - DevRel Engineer, Events & Community (EMEA)",
+      "location": "Germany | Portugal | France | Spain | Italy | The Netherlands",
       "department": "Engineering",
-      "url": "https://jobs.lever.co/filevine/21fbe868-f78e-449d-9ad0-efd5f752c383",
-      "board": "lever",
+      "url": "https://jobs.ashbyhq.com/clickhouse/49953f5a-271a-492f-a8be-50b8f028fbd7",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-18T13:28:56.872+00:00"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Langfuse - Senior Backend Engineer",
+      "location": "Germany | Portugal | France | Spain | Italy | The Netherlands",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/clickhouse/31500bec-b690-4795-b4d6-0dce06a4c180",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-18T13:25:09.032+00:00"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Langfuse - Senior Product Engineer",
+      "location": "Germany | Portugal | France | Spain | Italy | The Netherlands",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/clickhouse/0087feaa-a275-427d-bf4a-14a508708687",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-18T13:28:27.411+00:00"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Senior Software Engineer (Backend) - AI/ML",
+      "location": "Australia",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/clickhouse/af27c13b-e61a-4c56-8c63-a12037c4465f",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-09-18T14:31:18.668+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Account Executive - Italy - SMB",
+      "location": "Italy | Milan",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/5e43ae90-da6a-4a94-b497-458fd6b160e2",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-29T11:44:41.189+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Account Manager - Southern Europe",
+      "location": "Spain | Italy",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/78c564eb-ee87-46d9-b2fd-4322a223a547",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-15T10:29:45.073+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Enterprise Account Executive - Japan",
+      "location": "Japan | Tokyo",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-21T11:23:02.336+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Revenue Partnerships - Southern Latam",
+      "location": "Argentina",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/1b43cf6f-bc1f-4241-b8a2-5f85fb4ea028",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-10-20T15:20:01.851+00:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Collections Segmentation & Analytics Lead",
+      "location": "São Paulo, São Paulo, Brazil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4412393009",
+      "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-12T11:19:38Z"
+      "posted_at": "2026-10-16T14:23:19-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Especialista de Performance & Analytics – Incentivos",
+      "location": "Brasil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4401237009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-13T18:17:11-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Senior Product Manager",
+      "location": "Brasil | São Paulo",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4417101009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-30T13:06:11-04:00"
+    },
+    {
+      "company": "Resend",
+      "title": "Backend Engineer",
+      "location": "Europe",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/resend/6589bee8-3ec9-4620-90b6-890b23464c4d",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-18T15:02:39.701+00:00"
+    },
+    {
+      "company": "RevenueCat",
+      "title": "Senior Product Manager, Analytics Features",
+      "location": "Americas | EMEA",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/revenuecat/7a64d716-1a66-49d0-910b-a07d36d0b498",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-18T19:24:24.311+00:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Senior Product Analyst - Credit Products",
+      "location": "India, Bengaluru; India, Delhi NCR; India, Hyderabad | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7797294003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-15T03:53:37-04:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Agentic Engineering Platform Engineer",
+      "location": "Berlin Office | Bosnia | Romania | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Moldova | Kosovo | Portugal | Poland | Serbia | Germany | Austria | Finland | Montenegro | London Office | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/n8n/1af7a193-334d-4d5c-b45d-250122d9c3f1",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-29T16:02:14.258+00:00"
     }
   ]
 }

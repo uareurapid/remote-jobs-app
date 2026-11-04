@@ -1,6 +1,217 @@
 {
-  "date": "2026-11-03",
-  "crawl_time_utc": "2026-11-03T10:42:11.532440+00:00",
-  "total_new": 0,
-  "jobs": []
+  "date": "2026-11-04",
+  "crawl_time_utc": "2026-11-04T10:40:58.077794+00:00",
+  "total_new": 21,
+  "jobs": [
+    {
+      "company": "Arize AI",
+      "title": "Enterprise Account Executive, EMEA",
+      "location": "EMEA",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/arizeai/jobs/6242516004",
+      "board": "greenhouse",
+      "remote": true,
+      "posted_at": "2026-11-03T14:30:49-05:00"
+    },
+    {
+      "company": "Assured",
+      "title": "Senior GTM Recruiter",
+      "location": "Remote",
+      "department": "People",
+      "url": "https://jobs.ashbyhq.com/assured/db5aa88c-5a90-4cf1-a702-cf7165ebb6ab",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-03T20:13:58.238+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Data Annotation Specialist, Safety",
+      "location": "Canada | Calgary | Vancouver | Toronto | Montreal",
+      "department": "Data Quality (Contract)",
+      "url": "https://jobs.ashbyhq.com/cohere/0cf19dbd-bfa9-425f-a357-e2bd874bb489",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-03T21:17:55.627+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Company Operations Lead",
+      "location": "London | United States | New York | United Kingdom",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/4aaebda4-53be-424c-8246-cde77ff853bb",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-03T14:37:01.932+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
+      "location": "United States | Poland | United Kingdom | Bulgaria",
+      "department": "Engineering & Product",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-03T10:59:45.047+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "People Partner Engineering & Product",
+      "location": "Dublin | New York | London | Boston",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/elevenlabs/b050f85c-70d5-4da6-8224-bf9f8f4c5563",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-11-03T15:00:30.551+00:00"
+    },
+    {
+      "company": "Federato",
+      "title": "Technical Program Manager",
+      "location": "US and Canada",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/federato/jobs/5471957008",
+      "board": "greenhouse",
+      "remote": true,
+      "posted_at": "2026-11-03T19:53:51-05:00"
+    },
+    {
+      "company": "Filevine",
+      "title": "Senior Software Development Engineer in Test",
+      "location": "Bratislava Engineering hybrid",
+      "department": "Engineering",
+      "url": "https://jobs.lever.co/filevine/fc5419e5-1a2a-4b21-a54d-2aa5a8d9cef3",
+      "board": "lever",
+      "remote": false,
+      "posted_at": "2026-10-13T09:32:40Z"
+    },
+    {
+      "company": "Filevine",
+      "title": "Software Engineer",
+      "location": "Bratislava Engineering hybrid",
+      "department": "Engineering",
+      "url": "https://jobs.lever.co/filevine/21fbe868-f78e-449d-9ad0-efd5f752c383",
+      "board": "lever",
+      "remote": false,
+      "posted_at": "2026-10-12T11:19:38Z"
+    },
+    {
+      "company": "Kong",
+      "title": "AI Evangelist - EMEA",
+      "location": "England, United Kingdom",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/5d8b92a9-3fd9-4b7a-810d-b1eb2d3b6adb",
+      "board": "ashby",
+      "remote": false,
+      "posted_at": "2026-11-04T09:54:06.930+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Forward Deployed Engineer AI Gateway EMEA",
+      "location": "England, United Kingdom",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/3e5ef5b8-686d-4915-b436-26bcd2140951",
+      "board": "ashby",
+      "remote": false,
+      "posted_at": "2026-11-04T09:54:00.459+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Partner Sales Director",
+      "location": "Germany",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/7e5f0067-f998-4254-9ce3-21b6ebee0283",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-03T13:56:25.420+00:00"
+    },
+    {
+      "company": "OLX",
+      "title": "Principal Brand Designer",
+      "location": "Remote Poland, Poland Product remote",
+      "department": "Product",
+      "url": "https://jobs.eu.lever.co/olx/13deef2e-ce1e-43af-8d9e-730689a3f307",
+      "board": "lever",
+      "remote": true,
+      "posted_at": "2026-09-24T13:34:00Z"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Strategy & Ops Specialist ",
+      "location": "Mexico City, Mexico City, Mexico | Ciudad de México",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4456765009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-03T15:21:14-05:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Enterprise Business Development Representative",
+      "location": "North America | United Kingdom | United States | Portugal | Brazil | Australia | Canada | Argentina",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/sardine/d913dd28-070b-45c9-8ebf-20f0a2233ed6",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T00:11:20.738+00:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Product Analyst - Credit Products",
+      "location": "India, Bengaluru; India, Delhi NCR; India, Hyderabad | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7797294003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-15T03:53:37-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Product Design Manager",
+      "location": "United Kingdom | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8178946003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-03T11:19:54-05:00"
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Premium Cash Assistant",
+      "location": "\">Kinshasa, Democratic Republic of the Congo",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6236079004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Premium Cash Assistant",
+      "location": "\">Kinshasa, Democratic Republic of the Congo",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6240387004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Premium Cash Officer",
+      "location": "\">Malawi (MW)",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6240390004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "n8n",
+      "title": "Staff Platform Engineer, Agentic Engineering",
+      "location": "Berlin Office | Bosnia | Romania | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Moldova | Kosovo | Portugal | Poland | Serbia | Germany | Austria | Finland | Montenegro | London Office | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/n8n/1af7a193-334d-4d5c-b45d-250122d9c3f1",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-29T16:02:14.258+00:00"
+    }
+  ]
 }
