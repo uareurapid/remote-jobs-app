@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-11",
-  "crawl_time_utc": "2026-11-11T10:31:01.016513+00:00",
+  "date": "2026-11-12",
+  "crawl_time_utc": "2026-11-12T10:31:03.365443+00:00",
   "total_companies": 67,
-  "total_jobs": 673,
+  "total_jobs": 672,
   "stats": {
-    "total_found": 1251,
+    "total_found": 1232,
     "filtered_us": 0,
     "errors": 0,
-    "dropped_stale": 578
+    "dropped_stale": 560
   },
   "jobs": [
     {
@@ -312,7 +312,17 @@
     },
     {
       "company": "Casuno",
-      "title": "Account Manager ",
+      "title": "(Senior) Implementation Consultant (m/w/d)",
+      "location": "Berlin (Hybrid)",
+      "department": "Customer Success I General Contractor ",
+      "url": "https://jobs.ashbyhq.com/cosuno/816f5bb6-a611-49f3-b804-72cdf95b4043",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-11T12:03:26.244+00:00"
+    },
+    {
+      "company": "Casuno",
+      "title": "Account Manager (m/w/d)",
       "location": "Berlin/Remote",
       "department": "Customer Success I Subcontractor",
       "url": "https://jobs.ashbyhq.com/cosuno/71faf428-9b37-4fcc-b137-d415e23761c7",
@@ -332,7 +342,7 @@
     },
     {
       "company": "Casuno",
-      "title": "Chief of Staff ",
+      "title": "Chief of Staff (m/w/d) ",
       "location": "Germany",
       "department": "Business",
       "url": "https://jobs.ashbyhq.com/cosuno/2cbb668c-25e1-493c-8b02-b79ab999aada",
@@ -342,7 +352,7 @@
     },
     {
       "company": "Casuno",
-      "title": "Enterprise Account Executive (m/f/x)",
+      "title": "Enterprise Account Executive (f/m/d)",
       "location": "Berlin/Remote",
       "department": "Enterprise",
       "url": "https://jobs.ashbyhq.com/cosuno/7e049435-96a8-45f0-b040-8cfccb52d899",
@@ -358,7 +368,7 @@
       "url": "https://jobs.ashbyhq.com/cosuno/1949d828-fe66-4529-a7c7-c2350a5f23e0",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-16T15:09:25.603+00:00"
+      "posted_at": "2026-11-12T08:17:14.440+00:00"
     },
     {
       "company": "Casuno",
@@ -372,7 +382,7 @@
     },
     {
       "company": "Casuno",
-      "title": "Onboarding Manager ",
+      "title": "Implementation Consultant (m/w/d)",
       "location": "Berlin/Remote",
       "department": "Customer Success I Subcontractor",
       "url": "https://jobs.ashbyhq.com/cosuno/21601b55-4972-4098-a84c-c85988b7ed4e",
@@ -388,7 +398,7 @@
       "url": "https://jobs.ashbyhq.com/cosuno/30db9144-8853-4751-9346-92803c17c3e4",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-28T13:43:05.122+00:00"
+      "posted_at": "2026-11-12T08:17:28.104+00:00"
     },
     {
       "company": "Casuno",
@@ -399,6 +409,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-11-02T17:11:12.428+00:00"
+    },
+    {
+      "company": "Casuno",
+      "title": "Senior CRM & Lifecycle Manager",
+      "location": "Berlin/Remote",
+      "department": "Marketing",
+      "url": "https://jobs.ashbyhq.com/cosuno/51dfebec-aed7-4776-8720-44747d086ddc",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-12T08:18:15.923+00:00"
     },
     {
       "company": "Casuno",
@@ -419,16 +439,6 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-30T17:35:17.570+00:00"
-    },
-    {
-      "company": "Casuno",
-      "title": "Senior Talent Acquisition Manager – Commercial (f/m/d)",
-      "location": "Berlin/Remote",
-      "department": "Talent Acquisition",
-      "url": "https://jobs.ashbyhq.com/cosuno/057af559-d6ec-4636-a4e0-d936887344c0",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-20T08:00:24.186+00:00"
     },
     {
       "company": "Casuno",
@@ -469,16 +479,6 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-05T18:01:58.400+00:00"
-    },
-    {
-      "company": "ClickHouse",
-      "title": "Commercial Account Executive - Sydney",
-      "location": "Sydney",
-      "department": "Go-To-Market",
-      "url": "https://jobs.ashbyhq.com/clickhouse/d3f9fcac-cbb9-4d36-a7ff-70a107b6a008",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-01T20:40:13.358+00:00"
     },
     {
       "company": "ClickHouse",
@@ -662,16 +662,6 @@
     },
     {
       "company": "ClickHouse",
-      "title": "People Business Partner Lead, EMEA",
-      "location": "The Netherlands",
-      "department": "People",
-      "url": "https://jobs.ashbyhq.com/clickhouse/831dc884-fae9-408a-9dd7-35f5f4489b6a",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-02T19:44:50.577+00:00"
-    },
-    {
-      "company": "ClickHouse",
       "title": "Principal Product Manager, Billing & Marketplaces",
       "location": "Europe | Portugal | France | United Kingdom | Spain | Israel | The Netherlands",
       "department": "Product",
@@ -807,7 +797,7 @@
       "department": "Engineering",
       "url": "https://jobs.ashbyhq.com/clickhouse/bdcd9e31-ae11-48d7-8abb-30cd423055d9",
       "board": "ashby",
-      "remote": false,
+      "remote": true,
       "posted_at": "2026-11-11T10:29:34.143+00:00"
     },
     {
@@ -1592,16 +1582,6 @@
     },
     {
       "company": "DuckDuckGo",
-      "title": "Senior Growth Marketing Manager (App Installs)",
-      "location": "Slovakia (Remote) | Spain (Remote) | Czechia (Remote) | Switzerland (Remote) | United Kingdom (Remote) | Portugal (Remote) | USA (Remote) | Iceland (Remote) | Hungary (Remote) | Ireland (Remote) | South Africa (Remote) | Canada (Remote) | UK (Remote) | Poland (Remote)",
-      "department": "Marketing",
-      "url": "https://jobs.ashbyhq.com/duck-duck-go/f92e8a98-329d-4315-8fe5-276d848e1509",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-29T22:13:52.312+00:00"
-    },
-    {
-      "company": "DuckDuckGo",
       "title": "Senior Privacy Engineer",
       "location": "Japan (Remote) | Slovakia (Remote) | Spain (Remote) | Czechia (Remote) | Switzerland (Remote) | Estonia (Remote) | Singapore (Remote) | Mexico (Remote) | USA (Remote) | Israel (Remote) | Kyrgyzstan (Remote) | Bulgaria (Remote) | Austria (Remote) | India (Remote) | Iceland (Remote) | Hungary (Remote) | Ireland (Remote) | Canada (Remote) | South Africa (Remote) | Brazil (Remote) | Finland (Remote) | UK (Remote) | Romania (Remote) | Cyprus (Remote) | Malta (Remote) | Latvia (Remote) | Argentina (Remote) | Poland (Remote) | Uruguay (Remote)",
       "department": "Engineering",
@@ -1779,16 +1759,6 @@
       "board": "ashby",
       "remote": null,
       "posted_at": "2026-10-02T11:48:49.124+00:00"
-    },
-    {
-      "company": "ElevenLabs",
-      "title": "Billing Operations Manager",
-      "location": "London | Ireland | Australia | New York | Poland | Singapore | United Kingdom",
-      "department": "Finance",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-10T14:54:25.720+00:00"
     },
     {
       "company": "ElevenLabs",
@@ -2342,16 +2312,6 @@
     },
     {
       "company": "ElevenLabs",
-      "title": "Trust Strategy & Operations",
-      "location": "London | Dublin",
-      "department": "Engineering & Product",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/7ab03a75-830a-40ee-b4e5-bf83b31b1d24",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-30T09:58:17.051+00:00"
-    },
-    {
-      "company": "ElevenLabs",
       "title": "Website Growth Engineer",
       "location": "London | Spain | United States | Poland | United Kingdom",
       "department": "Engineering & Product",
@@ -2732,26 +2692,6 @@
     },
     {
       "company": "Kong",
-      "title": "Commercial Account Executive",
-      "location": "Australia",
-      "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/c0a59241-22c5-4931-8184-b6dd775c36cc",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-06T09:13:34.007+00:00"
-    },
-    {
-      "company": "Kong",
-      "title": "Commercial Account Executive",
-      "location": "Singapore",
-      "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/b36b8071-0b42-436d-bcc5-097c25dda14e",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-06T09:18:23.629+00:00"
-    },
-    {
-      "company": "Kong",
       "title": "Commerical Account Executive, Benelux",
       "location": "Netherlands | England, United Kingdom",
       "department": "All Cost Center",
@@ -2832,6 +2772,16 @@
     },
     {
       "company": "Kong",
+      "title": "Platform Engineering Manager",
+      "location": "Bangalore, India",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/98f658df-36b4-4581-a757-1744605fe5ef",
+      "board": "ashby",
+      "remote": false,
+      "posted_at": "2026-10-27T10:00:43.206+00:00"
+    },
+    {
+      "company": "Kong",
       "title": "Regional Sales Director, Enterprise - UK",
       "location": "England, United Kingdom",
       "department": "All Cost Center",
@@ -2862,16 +2812,6 @@
     },
     {
       "company": "Kong",
-      "title": "Senior Security Engineer (Security Champion), Runtimes",
-      "location": "Milan, Italy",
-      "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/8fb34850-c2c7-48fe-9f95-b8e114977ddc",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-14T15:25:31.851+00:00"
-    },
-    {
-      "company": "Kong",
       "title": "Senior Software Engineer ",
       "location": "Bangalore, India",
       "department": "All Cost Center",
@@ -2879,6 +2819,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-28T10:41:33.243+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Senior Software Engineer (Security Champion), Runtimes",
+      "location": "Milan, Italy",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/8fb34850-c2c7-48fe-9f95-b8e114977ddc",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-14T15:25:31.851+00:00"
     },
     {
       "company": "Kong",
@@ -3472,6 +3422,16 @@
     },
     {
       "company": "OLX",
+      "title": "Paid Growth Manager",
+      "location": "Poznań, Poland Marketing hybrid",
+      "department": "Marketing",
+      "url": "https://jobs.eu.lever.co/olx/4d6178e7-d703-4376-8be2-731fc2175c0f",
+      "board": "lever",
+      "remote": false,
+      "posted_at": "2026-11-10T12:47:39Z"
+    },
+    {
+      "company": "OLX",
       "title": "Principal Product Manager, Real Estate",
       "location": "Remote Spain, Spain Product remote",
       "department": "Product",
@@ -3562,7 +3522,7 @@
     },
     {
       "company": "Phantom",
-      "title": "Senior Backend Engineer (Data Platform)",
+      "title": "Senior Engineer, Backend (Data Platform)",
       "location": "Remote",
       "department": "Engineering",
       "url": "https://jobs.ashbyhq.com/phantom/b7d0a7f7-c1d0-43c3-936f-c97ff46ee72e",
@@ -3679,16 +3639,6 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-27T07:59:30-04:00"
-    },
-    {
-      "company": "QuintoAndar",
-      "title": "Especialista de Auditoria Interna - PcD",
-      "location": "São Paulo, São Paulo, Brazil",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4485985009",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-11-10T07:32:14-05:00"
     },
     {
       "company": "QuintoAndar",
@@ -3862,6 +3812,16 @@
     },
     {
       "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Financial Products Innovation Manager",
+      "location": "São Paulo, São Paulo, Brazil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4415083009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-11T15:29:39-05:00"
+    },
+    {
+      "company": "QuintoAndar",
       "title": "Grupo QuintoAndar | Gerente Comercial Farming B2B (City Owner) - Belo Horizonte",
       "location": "Brasil | Belo Horizonte",
       "department": "",
@@ -3879,6 +3839,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-11-10T14:52:47-05:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Gerente de Contas 1 (Hunter - New Business)",
+      "location": "São Paulo, São Paulo, Brazil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4464065009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-11T15:55:24-05:00"
     },
     {
       "company": "QuintoAndar",
@@ -3902,26 +3872,6 @@
     },
     {
       "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Head Data & AI",
-      "location": "Brasil",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4374595009",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-11-06T07:59:48-05:00"
-    },
-    {
-      "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Head of BizOps",
-      "location": "São Paulo, São Paulo, Brazil | Brasil",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4438562009",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-27T16:38:46-04:00"
-    },
-    {
-      "company": "QuintoAndar",
       "title": "Grupo QuintoAndar | Head of Controllership",
       "location": "Brasil | São Paulo",
       "department": "",
@@ -3929,16 +3879,6 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-15T14:29:28-04:00"
-    },
-    {
-      "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Head of Engineering",
-      "location": "Brasil | São Paulo",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4471857009",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-29T12:27:54-04:00"
     },
     {
       "company": "QuintoAndar",
@@ -4562,16 +4502,6 @@
     },
     {
       "company": "Sardine",
-      "title": "Senior Software Engineer, Frontend",
-      "location": "Canada | United States",
-      "department": "Engineering",
-      "url": "https://jobs.ashbyhq.com/sardine/0602a07b-6f97-44c8-84e0-b2b1483852e9",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-26T18:56:41.318+00:00"
-    },
-    {
-      "company": "Sardine",
       "title": "Software Engineer - Backend",
       "location": "India",
       "department": "Engineering",
@@ -4619,6 +4549,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-09-27T17:59:30.665+00:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Support Engineer",
+      "location": "Mexico",
+      "department": "Support Engineering",
+      "url": "https://jobs.ashbyhq.com/sardine/6f2e7d74-5e18-4c5d-acac-0735ccb8e0be",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-11T19:18:32.194+00:00"
     },
     {
       "company": "Sardine",
@@ -4739,6 +4679,36 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-24T16:04:20.762+00:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "Developer Relations Engineer",
+      "location": "Global",
+      "department": "Marketing",
+      "url": "https://jobs.ashbyhq.com/supabase/26f7817d-ca92-4094-a2b5-f22e07a218c4",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-11T22:44:19.400+00:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "Engineering Manager - Pipelines",
+      "location": "Global",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/supabase/51da9786-43c9-446e-bb84-653b17b5d6ac",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-12T02:33:40.725+00:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "Engineering Manager - Realtime",
+      "location": "Global",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/supabase/33caf92a-986f-4695-a84c-792720ff832d",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-12T02:49:10.278+00:00"
     },
     {
       "company": "Supabase",
@@ -4929,6 +4899,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-16T15:41:37.459+00:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "Senior Accountant ",
+      "location": "AMER",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/supabase/a6fc3980-3f96-4df9-a1b4-d7ed0e1ff7c4",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-12T02:00:51.509+00:00"
     },
     {
       "company": "Supabase",
@@ -5203,16 +5183,6 @@
     {
       "company": "Tide",
       "title": "Director of Engineering, KYX",
-      "location": "Bulgaria | London",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8014191003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-06T00:21:36-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Director of Engineering, KYX",
       "location": "Berlin, Germany | London",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8014199003",
@@ -5223,22 +5193,32 @@
     {
       "company": "Tide",
       "title": "Director of Engineering, KYX",
-      "location": "United Kingdom | London",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-05T04:23:17-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Director of Engineering, KYX",
       "location": "India, Hyderabad | London",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8014190003",
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-06T00:17:57-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Director of Engineering, KYX",
+      "location": "Bulgaria | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8014191003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-06T00:21:36-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Director of Engineering, KYX",
+      "location": "United Kingdom | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-05T04:23:17-04:00"
     },
     {
       "company": "Tide",
@@ -5273,12 +5253,12 @@
     {
       "company": "Tide",
       "title": "Engineering Manager, Core Infrastructure",
-      "location": "Bulgaria | Sofia",
+      "location": "Serbia | Sofia",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8034380003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8036676003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-19T03:16:47-04:00"
+      "posted_at": "2026-10-19T03:18:36-04:00"
     },
     {
       "company": "Tide",
@@ -5293,22 +5273,12 @@
     {
       "company": "Tide",
       "title": "Engineering Manager, Core Infrastructure",
-      "location": "Serbia | Sofia",
+      "location": "Bulgaria | Sofia",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8036676003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8034380003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-19T03:18:36-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Engineering Manager, Payment Services",
-      "location": "India, Hyderabad | Bengaluru | Delhi | Hyderabad",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8197482003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-11-06T05:49:15-05:00"
+      "posted_at": "2026-10-19T03:16:47-04:00"
     },
     {
       "company": "Tide",
@@ -5319,6 +5289,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-11-06T05:49:18-05:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Engineering Manager, Payment Services",
+      "location": "India, Hyderabad | Bengaluru | Delhi | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8197482003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-06T05:49:15-05:00"
     },
     {
       "company": "Tide",
@@ -5343,22 +5323,22 @@
     {
       "company": "Tide",
       "title": "Head of Engineering, Tide Credit Services",
-      "location": "Serbia | Lithuania",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8046430003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-27T14:32:54-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Head of Engineering, Tide Credit Services",
       "location": "Lithuania",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8040114003",
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-27T14:32:50-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Head of Engineering, Tide Credit Services",
+      "location": "Serbia | Lithuania",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8046430003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-27T14:32:54-04:00"
     },
     {
       "company": "Tide",
@@ -5393,22 +5373,22 @@
     {
       "company": "Tide",
       "title": "Head of Product, Credit Outcome",
-      "location": "India, Bengaluru | Hyderabad",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-28T09:00:48-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Head of Product, Credit Outcome",
       "location": "India, Delhi NCR | Hyderabad",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8047177003",
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-28T09:00:49-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Head of Product, Credit Outcome",
+      "location": "India, Bengaluru | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-28T09:00:48-04:00"
     },
     {
       "company": "Tide",
@@ -5419,16 +5399,6 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-19T10:51:24-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Inside Sales Executive (Fintech / SME Growth)",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006397003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-28T01:50:03-04:00"
     },
     {
       "company": "Tide",
@@ -5492,16 +5462,6 @@
     },
     {
       "company": "Tide",
-      "title": "Product Sales Executive (Banking & Payments)",
-      "location": "India, Delhi NCR",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006396003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-09-28T01:49:10-04:00"
-    },
-    {
-      "company": "Tide",
       "title": "SAR Analyst, Fincrime Intelligence and Reporting, UK (6 month contract)",
       "location": "India, Hyderabad",
       "department": "",
@@ -5509,6 +5469,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-14T02:46:57-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Security Operations Responder",
+      "location": "India, Hyderabad | Hyderabad | Sofia",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8200277003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-10T07:56:57-05:00"
     },
     {
       "company": "Tide",
@@ -5522,13 +5492,13 @@
     },
     {
       "company": "Tide",
-      "title": "Security Operations Responder",
-      "location": "India, Hyderabad | Hyderabad | Sofia",
+      "title": "Senior Content Manager",
+      "location": "India, Hyderabad | Hyderabad",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8200277003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8201311003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-11-10T07:56:57-05:00"
+      "posted_at": "2026-11-11T07:45:08-05:00"
     },
     {
       "company": "Tide",
@@ -5593,22 +5563,22 @@
     {
       "company": "Tide",
       "title": "Site Reliability Engineering Manager",
-      "location": "Bulgaria | Lithuania | Serbia",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-26T08:14:20-04:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Site Reliability Engineering Manager",
       "location": "Lithuania | Bulgaria | Serbia",
       "department": "",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-26T08:20:27-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Site Reliability Engineering Manager",
+      "location": "Bulgaria | Lithuania | Serbia",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-26T08:14:20-04:00"
     },
     {
       "company": "Tide",
@@ -5619,16 +5589,6 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-11-06T02:52:32-05:00"
-    },
-    {
-      "company": "Tide",
-      "title": "Staff Platform Engineer",
-      "location": "Bulgaria | Sofia",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8036817003",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-21T02:35:22-04:00"
     },
     {
       "company": "Tide",
@@ -5649,6 +5609,16 @@
       "board": "greenhouse",
       "remote": false,
       "posted_at": "2026-10-21T02:44:03-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Staff Platform Engineer",
+      "location": "Bulgaria | Sofia",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8036817003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-21T02:35:22-04:00"
     },
     {
       "company": "Tide",
@@ -6162,18 +6132,8 @@
     },
     {
       "company": "Wave Mobile Money",
-      "title": "People Partner",
-      "location": "\">Banjul, The Gambia",
-      "department": "",
-      "url": "https://www.wave.com/en/careers/job/5722332004/",
-      "board": "generic",
-      "remote": true,
-      "posted_at": ""
-    },
-    {
-      "company": "Wave Mobile Money",
       "title": "People Partner- Support",
-      "location": "\">Abidjan, Côte d&#39;Ivoire",
+      "location": "\">Banjul, The Gambia",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6134008004/",
       "board": "generic",
@@ -6183,7 +6143,7 @@
     {
       "company": "Wave Mobile Money",
       "title": "People Partner- Support",
-      "location": "\">Ouagadougou, Burkina Faso",
+      "location": "\">Abidjan, Côte d&#39;Ivoire",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6134012004/",
       "board": "generic",
@@ -6193,7 +6153,7 @@
     {
       "company": "Wave Mobile Money",
       "title": "People Programs Manager",
-      "location": "\">Remote",
+      "location": "\">Ouagadougou, Burkina Faso",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6101291004/",
       "board": "generic",
@@ -6283,11 +6243,11 @@
     {
       "company": "Wave Mobile Money",
       "title": "Regional IT Manager",
-      "location": "\">OpCo",
+      "location": "\">Remote",
       "department": "",
       "url": "https://www.wave.com/en/careers/job/6102657004/",
       "board": "generic",
-      "remote": false,
+      "remote": true,
       "posted_at": ""
     },
     {
@@ -6482,16 +6442,6 @@
     },
     {
       "company": "n8n",
-      "title": "Enterprise Sales Leader (UK-based)",
-      "location": "London Office | United Kingdom",
-      "department": "Sales",
-      "url": "https://jobs.ashbyhq.com/n8n/01e97911-afbc-4d4b-bdc7-ea6cd5e51662",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-02T15:47:45.326+00:00"
-    },
-    {
-      "company": "n8n",
       "title": "Enterprise Sales Leader, DACH",
       "location": "Berlin Office | Germany",
       "department": "Sales",
@@ -6502,6 +6452,16 @@
     },
     {
       "company": "n8n",
+      "title": "Enterprise Sales Leader, EMEA (Nordics, Benelux, Middle East & Africa)",
+      "location": "London Office | Netherlands | Germany | Ireland | United Kingdom",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/01e97911-afbc-4d4b-bdc7-ea6cd5e51662",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-02T15:47:45.326+00:00"
+    },
+    {
+      "company": "n8n",
       "title": "Head of Demand Generation",
       "location": "Berlin Office | Netherlands | Portugal | Poland | Denmark | United Kingdom | Spain | United States",
       "department": "Marketing",
@@ -6509,6 +6469,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-11-11T09:44:40.761+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Head of Enterprise Product",
+      "location": "Berlin Office | Bosnia | Romania | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Portugal | Serbia | Germany | Finland | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Product",
+      "url": "https://jobs.ashbyhq.com/n8n/cc5ce6e0-5d50-4cfd-a522-4304dc09d29b",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-11T15:16:22.133+00:00"
     },
     {
       "company": "n8n",
@@ -6549,6 +6519,26 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-10-31T00:07:57.619+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Lead Deployment Strategist - EMEA",
+      "location": "Berlin Office | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Portugal | Poland | Serbia | Austria | Finland | Montenegro | London Office | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-11T16:23:18.596+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Lead Forward Deployed Engineer - EMEA",
+      "location": "Berlin Office | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Portugal | Poland | Serbia | Austria | Finland | Montenegro | London Office | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/fb5e4f97-a769-4b87-95f4-bdc5e4c3b031",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-11T16:05:26.101+00:00"
     },
     {
       "company": "n8n",
