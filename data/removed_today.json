@@ -1,232 +1,242 @@
 {
-  "date": "2026-11-12",
-  "crawl_time_utc": "2026-11-12T10:31:03.365443+00:00",
-  "total_removed": 23,
+  "date": "2026-11-13",
+  "crawl_time_utc": "2026-11-13T10:31:05.398111+00:00",
+  "total_removed": 24,
   "jobs": [
     {
-      "company": "Casuno",
-      "title": "Account Manager ",
-      "location": "Berlin/Remote",
-      "department": "Customer Success I Subcontractor",
-      "url": "https://jobs.ashbyhq.com/cosuno/71faf428-9b37-4fcc-b137-d415e23761c7",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-28T14:57:01.533+00:00"
-    },
-    {
-      "company": "Casuno",
-      "title": "Chief of Staff ",
-      "location": "Germany",
-      "department": "Business",
-      "url": "https://jobs.ashbyhq.com/cosuno/2cbb668c-25e1-493c-8b02-b79ab999aada",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-22T11:23:30.302+00:00"
-    },
-    {
-      "company": "Casuno",
-      "title": "Enterprise Account Executive (m/f/x)",
-      "location": "Berlin/Remote",
-      "department": "Enterprise",
-      "url": "https://jobs.ashbyhq.com/cosuno/7e049435-96a8-45f0-b040-8cfccb52d899",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-05T17:03:04.333+00:00"
-    },
-    {
-      "company": "Casuno",
-      "title": "Onboarding Manager ",
-      "location": "Berlin/Remote",
-      "department": "Customer Success I Subcontractor",
-      "url": "https://jobs.ashbyhq.com/cosuno/21601b55-4972-4098-a84c-c85988b7ed4e",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-28T19:47:46.478+00:00"
-    },
-    {
-      "company": "Casuno",
-      "title": "Senior Talent Acquisition Manager – Commercial (f/m/d)",
-      "location": "Berlin/Remote",
-      "department": "Talent Acquisition",
-      "url": "https://jobs.ashbyhq.com/cosuno/057af559-d6ec-4636-a4e0-d936887344c0",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-20T08:00:24.186+00:00"
-    },
-    {
       "company": "ClickHouse",
-      "title": "Commercial Account Executive - Sydney",
-      "location": "Sydney",
-      "department": "Go-To-Market",
-      "url": "https://jobs.ashbyhq.com/clickhouse/d3f9fcac-cbb9-4d36-a7ff-70a107b6a008",
+      "title": "Counsel, Commercial (AMER)",
+      "location": "United States | Canada",
+      "department": "Legal",
+      "url": "https://jobs.ashbyhq.com/clickhouse/24a76e26-93f6-4fcd-9e0c-59ca05eac1df",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-01T20:40:13.358+00:00"
+      "posted_at": "2026-11-10T04:10:54.174+00:00"
     },
     {
-      "company": "ClickHouse",
-      "title": "People Business Partner Lead, EMEA",
-      "location": "The Netherlands",
-      "department": "People",
-      "url": "https://jobs.ashbyhq.com/clickhouse/831dc884-fae9-408a-9dd7-35f5f4489b6a",
+      "company": "Cohere",
+      "title": "Talent Partner, G&A (Contract)",
+      "location": "New York | Austin | San Francisco | Canada | Seattle | United States | Los Angeles | Toronto",
+      "department": "People Operations",
+      "url": "https://jobs.ashbyhq.com/cohere/bfa95525-f25f-4445-947e-c36308c1fc83",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-02T19:44:50.577+00:00"
-    },
-    {
-      "company": "DuckDuckGo",
-      "title": "Senior Growth Marketing Manager (App Installs)",
-      "location": "Slovakia (Remote) | Spain (Remote) | Czechia (Remote) | Switzerland (Remote) | United Kingdom (Remote) | Portugal (Remote) | USA (Remote) | Iceland (Remote) | Hungary (Remote) | Ireland (Remote) | South Africa (Remote) | Canada (Remote) | UK (Remote) | Poland (Remote)",
-      "department": "Marketing",
-      "url": "https://jobs.ashbyhq.com/duck-duck-go/f92e8a98-329d-4315-8fe5-276d848e1509",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-29T22:13:52.312+00:00"
+      "posted_at": "2026-10-29T22:30:01.759+00:00"
     },
     {
       "company": "ElevenLabs",
-      "title": "Billing Operations Manager",
-      "location": "London | Ireland | Australia | New York | Poland | Singapore | United Kingdom",
-      "department": "Finance",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
+      "title": "B2B Marketing - India",
+      "location": "India",
+      "department": "Growth",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8",
       "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-10T14:54:25.720+00:00"
+      "remote": null,
+      "posted_at": "2026-10-29T16:29:43.550+00:00"
     },
     {
       "company": "ElevenLabs",
-      "title": "Trust Strategy & Operations",
-      "location": "London | Dublin",
-      "department": "Engineering & Product",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/7ab03a75-830a-40ee-b4e5-bf83b31b1d24",
+      "title": "Executive Assistant - LATAM",
+      "location": "Mexico | Brazil",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/84641293-96a2-47dc-b3c4-487f33f1485d",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-30T09:58:17.051+00:00"
+      "posted_at": "2026-10-27T18:30:52.051+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Technical Customer Support Specialist",
+      "location": "Australia | New Zealand | Taiwan",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/f2bf078d-d104-4a7b-96fd-5187a550f4a0",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-10T05:14:02.142+00:00"
     },
     {
       "company": "Kong",
-      "title": "Commercial Account Executive",
-      "location": "Australia",
+      "title": "Regional Sales Director, Enterprise - UK",
+      "location": "England, United Kingdom",
       "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/c0a59241-22c5-4931-8184-b6dd775c36cc",
+      "url": "https://jobs.ashbyhq.com/kong/f327f568-ba90-47c6-af53-bbadc5cd636b",
       "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-06T09:13:34.007+00:00"
+      "remote": false,
+      "posted_at": "2026-11-09T08:50:49.212+00:00"
     },
     {
       "company": "Kong",
-      "title": "Commercial Account Executive",
-      "location": "Singapore",
+      "title": "Senior Software Engineer, API Gateway - Shanghai",
+      "location": "Shanghai, China",
       "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/b36b8071-0b42-436d-bcc5-097c25dda14e",
+      "url": "https://jobs.ashbyhq.com/kong/0eb1c603-23cd-4d32-93fb-02d42463c1f7",
       "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-06T09:18:23.629+00:00"
-    },
-    {
-      "company": "Kong",
-      "title": "Senior Security Engineer (Security Champion), Runtimes",
-      "location": "Milan, Italy",
-      "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/8fb34850-c2c7-48fe-9f95-b8e114977ddc",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-10-14T15:25:31.851+00:00"
-    },
-    {
-      "company": "Phantom",
-      "title": "Senior Backend Engineer (Data Platform)",
-      "location": "Remote",
-      "department": "Engineering",
-      "url": "https://jobs.ashbyhq.com/phantom/b7d0a7f7-c1d0-43c3-936f-c97ff46ee72e",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-11-04T19:20:47.698+00:00"
+      "remote": false,
+      "posted_at": "2026-10-23T06:36:54.205+00:00"
     },
     {
       "company": "QuintoAndar",
-      "title": "Especialista de Auditoria Interna - PcD",
+      "title": "Customer Success Lead",
+      "location": "Mexico City, Mexico City, Mexico | Ciudad de México",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4371929009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-29T17:57:43-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Data Specialist",
+      "location": "Argentina | Buenos Aires",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4449573009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-27T07:59:30-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Analista de Treinamento e Comunidade",
       "location": "São Paulo, São Paulo, Brazil",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4485985009",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4415225009",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-11-10T07:32:14-05:00"
+      "posted_at": "2026-10-21T07:39:12-04:00"
     },
     {
       "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Head Data & AI",
-      "location": "Brasil",
+      "title": "Grupo QuintoAndar | Especialista de Tesouraria",
+      "location": "São Paulo, São Paulo, Brazil",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4374595009",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4434126009",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-11-06T07:59:48-05:00"
+      "posted_at": "2026-10-09T13:09:21-04:00"
     },
     {
       "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Head of BizOps",
-      "location": "São Paulo, São Paulo, Brazil | Brasil",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4438562009",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-10-27T16:38:46-04:00"
-    },
-    {
-      "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Head of Engineering",
+      "title": "Grupo QuintoAndar | Gerente de Contas – Canal de Corretores Parceiros (Consórcio) ",
       "location": "Brasil | São Paulo",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4471857009",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4479254009",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-10-29T12:27:54-04:00"
+      "posted_at": "2026-11-10T12:38:03-05:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Staff Product Designer",
+      "location": "Brasil | São Paulo",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4422353009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-04T17:54:41-05:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Supervisor(a) de Operações – Reclame Aqui",
+      "location": "Brasil | São Paulo",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4409891009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-28T14:08:05-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Inbound Sales Lead",
+      "location": "Mexico City, Mexico City, Mexico | Ciudad de México",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4396907009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-29T15:52:07-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Senior Strategy & Operations Manager",
+      "location": "Mexico City, Mexico City, Mexico | Ciudad de México",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4400927009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-09-30T14:30:46-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Strategy & Ops Specialist ",
+      "location": "Mexico City, Mexico City, Mexico | Ciudad de México",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4456765009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-03T15:21:14-05:00"
     },
     {
       "company": "Sardine",
-      "title": "Senior Software Engineer, Frontend",
-      "location": "Canada | United States",
+      "title": "Senior Software Engineer ",
+      "location": "Brazil | Florianópolis | Belo Horizonte | Curitiba | Campinas | São José dos Campos | São Paulo | Rio de Janeiro",
       "department": "Engineering",
-      "url": "https://jobs.ashbyhq.com/sardine/0602a07b-6f97-44c8-84e0-b2b1483852e9",
+      "url": "https://jobs.ashbyhq.com/sardine/301662be-e7ab-4827-936a-13fe02add4aa",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-10-26T18:56:41.318+00:00"
+      "posted_at": "2026-09-27T17:59:54.710+00:00"
+    },
+    {
+      "company": "Sardine",
+      "title": "Strategic Account Manager",
+      "location": "North America | United States | Canada",
+      "department": "Account Management",
+      "url": "https://jobs.ashbyhq.com/sardine/9d6e2797-71e3-4244-9cf0-7ccbf0f707da",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-09-27T17:59:30.665+00:00"
     },
     {
       "company": "Tide",
-      "title": "Inside Sales Executive (Fintech / SME Growth)",
-      "location": "India, Delhi NCR",
+      "title": "Head of Finance Business Partnering, Operations & Technology",
+      "location": "India, Delhi NCR | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006397003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8015536003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-09-28T01:50:03-04:00"
+      "posted_at": "2026-10-07T10:15:36-04:00"
     },
     {
       "company": "Tide",
-      "title": "Product Sales Executive (Banking & Payments)",
-      "location": "India, Delhi NCR",
+      "title": "Policy and Procedure Lead - Ongoing Monitoring",
+      "location": "United Kingdom | London",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8006396003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8006407003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-09-28T01:49:10-04:00"
+      "posted_at": "2026-09-28T02:31:37-04:00"
     },
     {
       "company": "Wave Mobile Money",
-      "title": "People Partner",
-      "location": "\">Banjul, The Gambia",
+      "title": "Marketing Manager",
+      "location": "\">Bamako, Mali",
       "department": "",
-      "url": "https://www.wave.com/en/careers/job/5722332004/",
+      "url": "https://www.wave.com/en/careers/job/6127381004/",
       "board": "generic",
       "remote": true,
       "posted_at": ""
     },
     {
+      "company": "Wave Mobile Money",
+      "title": "Security Officer",
+      "location": "\">Banjul, The Gambia",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6212903004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
       "company": "n8n",
-      "title": "Enterprise Sales Leader (UK-based)",
-      "location": "London Office | United Kingdom",
+      "title": "Enterprise Sales Leader, EMEA (Nordics, Benelux, Middle East & Africa)",
+      "location": "London Office | Netherlands | Germany | Ireland | United Kingdom",
       "department": "Sales",
       "url": "https://jobs.ashbyhq.com/n8n/01e97911-afbc-4d4b-bdc7-ea6cd5e51662",
       "board": "ashby",
