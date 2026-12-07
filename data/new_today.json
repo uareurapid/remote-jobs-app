@@ -1,6 +1,317 @@
 {
-  "date": "2026-12-04",
-  "crawl_time_utc": "2026-12-04T10:54:14.146190+00:00",
-  "total_new": 0,
-  "jobs": []
+  "date": "2026-12-07",
+  "crawl_time_utc": "2026-12-07T12:51:04.818968+00:00",
+  "total_new": 31,
+  "jobs": [
+    {
+      "company": "ClickHouse",
+      "title": "Principal Product Manager - ClickStack",
+      "location": "United States | Canada | France | United Kingdom | Germany | The Netherlands",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-05T01:48:38.740+00:00"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Technical Account Manager Architect - EMEA (France)",
+      "location": "France",
+      "department": "Support Services",
+      "url": "https://jobs.ashbyhq.com/clickhouse/0be406c8-5842-4665-8394-21e92e0a1c43",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-07T09:10:24.332+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Senior Analyst, Product & Technology ",
+      "location": "United States | Canada",
+      "department": "Business Operations",
+      "url": "https://jobs.ashbyhq.com/cohere/cf424011-c37e-4477-b19c-65dcfb416054",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T20:07:15.284+00:00"
+    },
+    {
+      "company": "DuckDuckGo",
+      "title": "Staff Data Scientist",
+      "location": "Slovakia (Remote) | Spain (Remote) | Czechia (Remote) | Switzerland (Remote) | Estonia (Remote) | Singapore (Remote) | Slovenia (Remote) | Mexico (Remote) | Portugal (Remote) | USA (Remote) | Israel (Remote) | Kyrgyzstan (Remote) | Bulgaria (Remote) | Austria (Remote) | Iceland (Remote) | Croatia (Remote) | Hungary (Remote) | Ireland (Remote) | Canada (Remote) | South Africa (Remote) | Brazil (Remote) | Mauritius (Remote) | UK (Remote) | Romania (Remote) | Cyprus (Remote) | Malta (Remote) | Latvia (Remote) | Argentina (Remote) | Bosnia and Herzegovina (Remote) | Poland (Remote) | Uruguay (Remote)",
+      "department": "Data Science",
+      "url": "https://jobs.ashbyhq.com/duck-duck-go/9c381171-f346-4d7a-876a-509fe046760f",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-28T13:26:47.777+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Account Executive - Brazil - Mid Market ",
+      "location": "Brazil",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T14:19:20.033+00:00"
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Sales Development - ANZ",
+      "location": "Australia",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/aac94946-449f-4822-8299-2c0c19cf6a7d",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T13:48:22.309+00:00"
+    },
+    {
+      "company": "Form3",
+      "title": "Senior Platform Engineer - AI Resilience & Security Enhancements (Contract)",
+      "location": "100% Remote (Europe*) | Form3 London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/541/jobs/8972664002",
+      "board": "greenhouse",
+      "remote": true,
+      "posted_at": "2026-12-04T13:09:03-05:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Engagement Manager ",
+      "location": "Canada",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/f256936c-4a48-4040-8744-1755ab4c3904",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-30T23:19:04.717+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Enterprise Account Executive, France",
+      "location": "France",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/209992db-097c-4e5b-9a32-88dbf7992b79",
+      "board": "ashby",
+      "remote": false,
+      "posted_at": "2026-12-04T17:15:53.190+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Forward Deployed Engineer",
+      "location": "France | England, United Kingdom",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/456324ef-164a-4698-be6d-d94ec1a90761",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T13:32:45.505+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Forward Deployed Engineer",
+      "location": "England, United Kingdom | Sweden",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/2762e9d3-738b-41ad-a84e-c1471a334b68",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T13:33:35.724+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Software Engineer 2",
+      "location": "Bangalore, India",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/2f6e0958-59f5-4a4a-80a9-85aeb52d70fd",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-07T08:49:54.027+00:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Staff Solutions Engineer (AI Connectivity)",
+      "location": "Germany",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/97b623b4-a56f-4cd6-abb5-5be946a46d19",
+      "board": "ashby",
+      "remote": false,
+      "posted_at": "2026-12-04T14:59:35.422+00:00"
+    },
+    {
+      "company": "Natter",
+      "title": "Staff Product Designer",
+      "location": "GMT */-3hrs",
+      "department": "Product",
+      "url": "https://jobs.ashbyhq.com/Natter/a2e2c980-d6e0-4808-96ee-23349d753fb8",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-07T12:03:13.256+00:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Especialista de Negócios – Business Operations (Benvi) ",
+      "location": "Brasil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4522723009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-12-04T15:47:26-05:00"
+    },
+    {
+      "company": "Runway",
+      "title": "Business Development Representative, Canada",
+      "location": "Remote",
+      "department": "Commercial",
+      "url": "https://jobs.ashbyhq.com/runway-ml/c41fb655-4b4d-45bb-b2aa-7a0cb038c6f3",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T21:29:14.226+00:00"
+    },
+    {
+      "company": "Runway",
+      "title": "Business Development Representative, London",
+      "location": "London",
+      "department": "Commercial",
+      "url": "https://jobs.ashbyhq.com/runway-ml/6b2d884b-7072-4220-8007-7150bf5fb6eb",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T21:26:46.434+00:00"
+    },
+    {
+      "company": "Runway",
+      "title": "Enterprise/Sr. Enterprise Account Executive, Canada",
+      "location": "Remote",
+      "department": "Commercial",
+      "url": "https://jobs.ashbyhq.com/runway-ml/593c3af5-3366-4ad1-80f5-caa3337f9dc5",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T21:11:28.527+00:00"
+    },
+    {
+      "company": "Runway",
+      "title": "Enterprise/Sr. Enterprise Account Executive, London",
+      "location": "Remote",
+      "department": "Commercial",
+      "url": "https://jobs.ashbyhq.com/runway-ml/683b7eaa-e054-4aa6-aed2-d6f126d97c85",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T21:09:50.630+00:00"
+    },
+    {
+      "company": "Runway",
+      "title": "Mid-Market Account Executive, Canada",
+      "location": "Remote",
+      "department": "Commercial",
+      "url": "https://jobs.ashbyhq.com/runway-ml/150c77d3-a81e-45fb-ac94-e3205d9dac5a",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T20:57:52.627+00:00"
+    },
+    {
+      "company": "Runway",
+      "title": "Scaled Success Account Manager",
+      "location": "Remote",
+      "department": "Customer Experience",
+      "url": "https://jobs.ashbyhq.com/runway-ml/eab0115d-aa51-4ecc-987c-258f24ab5ae2",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T21:31:22.228+00:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
+      "location": "APAC",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T14:52:04.353+00:00"
+    },
+    {
+      "company": "Tide",
+      "title": "CRM Lead - Payment Services",
+      "location": "United Kingdom | London",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8219205003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-12-04T09:14:09-05:00"
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Agent Operations Regional Lead",
+      "location": "\">Kinshasa, Democratic Republic of the Congo",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6275400004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Customer Support Representative",
+      "location": "\">Niamey, Niger",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6268692004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Regional Lead",
+      "location": "\">Ouagadougou, Burkina Faso",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6279580004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "n8n",
+      "title": "Low-touch Customer Success Manager (DACH) - Remote",
+      "location": "Germany | Norway | Netherlands | Portugal | Poland | Austria | Finland | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/79ed339f-6e3f-4db3-a205-6c2cdbda9a62",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T20:10:55.016+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Renewals Specialist - Remote ",
+      "location": "Germany | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Kosovo | Portugal | Poland | Serbia | Austria | Finland | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/4dc9d6a7-3e1a-414a-b4eb-936e12ea07a9",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T20:54:06.332+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Sales Development Representative EMEA",
+      "location": "London, United Kingdom",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/10fa4cac-9045-4f26-a945-9a690616e9b8",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-02T09:31:31.698+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Senior Customer Success Manager - EMEA (Remote)",
+      "location": "Germany | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Kosovo | Portugal | Poland | Serbia | Austria | Finland | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/f46b6270-0fe9-410e-a52f-da82753ff719",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T19:30:09.397+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Strategic Customer Success Manager (DACH) - Remote",
+      "location": "Germany | Norway | Estonia | Slovenia | Hungary | Portugal | Poland | Austria | Finland | Albania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-04T18:34:58.669+00:00"
+    }
+  ]
 }
