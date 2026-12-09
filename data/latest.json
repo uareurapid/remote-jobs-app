@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
-  "crawl_time_utc": "2026-12-09T09:30:01.115833+00:00",
+  "crawl_time_utc": "2026-12-09T10:42:51.563528+00:00",
   "total_companies": 67,
-  "total_jobs": 591,
+  "total_jobs": 592,
   "stats": {
-    "total_found": 1211,
+    "total_found": 1212,
     "filtered_us": 0,
     "errors": 0,
     "dropped_stale": 620
@@ -5649,6 +5649,16 @@
       "board": "ashby",
       "remote": true,
       "posted_at": "2026-12-01T18:19:01.914+00:00"
+    },
+    {
+      "company": "n8n",
+      "title": "Head of Support Engineering (Remote Europe)",
+      "location": "Germany | Netherlands | Portugal | Poland | Austria | Finland | Ireland | Denmark | Belgium | Czech Republic | United Kingdom | Spain",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/n8n/c0d382eb-aaab-49ac-b184-b2725144050c",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-09T09:36:52.205+00:00"
     },
     {
       "company": "n8n",
