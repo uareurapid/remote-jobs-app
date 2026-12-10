@@ -1,6 +1,137 @@
 {
-  "date": "2026-12-09",
-  "crawl_time_utc": "2026-12-09T10:42:51.563528+00:00",
-  "total_removed": 0,
-  "jobs": []
+  "date": "2026-12-10",
+  "crawl_time_utc": "2026-12-10T11:33:18.441675+00:00",
+  "total_removed": 13,
+  "jobs": [
+    {
+      "company": "ElevenLabs",
+      "title": "Sales Development - Japan ",
+      "location": "Tokyo | Japan",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/5db6aeaa-1074-41cd-8f2c-10ccfac73918",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-11T02:58:01.155+00:00"
+    },
+    {
+      "company": "Federato",
+      "title": "Customer Engineer (Pre-Sales) ",
+      "location": "US and Canada",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/federato/jobs/5465127008",
+      "board": "greenhouse",
+      "remote": true,
+      "posted_at": "2026-10-27T15:25:56-04:00"
+    },
+    {
+      "company": "Kong",
+      "title": "Regional Sales Director - Germany",
+      "location": "Germany",
+      "department": "All Cost Center",
+      "url": "https://jobs.ashbyhq.com/kong/1265d285-088c-4d62-a537-729d1769893e",
+      "board": "ashby",
+      "remote": false,
+      "posted_at": "2026-11-16T16:31:28.782+00:00"
+    },
+    {
+      "company": "MagicSchool AI",
+      "title": "Head of Engineering",
+      "location": "Remote",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/magicschool/29e1fd55-f1df-4968-a3d0-36762ae4b090",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-03T21:09:46.163+00:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Analista Compliance Pleno",
+      "location": "São Paulo, São Paulo, Brazil | Brasil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4462819009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-27T18:21:02-04:00"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Analista Compliance Sênior",
+      "location": "São Paulo, São Paulo, Brazil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4459780009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-27T18:57:05-04:00"
+    },
+    {
+      "company": "Supabase",
+      "title": "Data API Engineer",
+      "location": "Global",
+      "department": "Engineering",
+      "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-10-24T16:04:20.762+00:00"
+    },
+    {
+      "company": "Tide",
+      "title": "CRM Manager - Member Engagement",
+      "location": "Bulgaria | Sofia",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8042667003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-25T05:07:09-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "CRM Manager – Subscriptions",
+      "location": "India, Hyderabad | Hyderabad",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8042627003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-25T04:58:14-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "KYC Analyst",
+      "location": "Bulgaria | Sofia",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8039965003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-10-26T12:40:36-04:00"
+    },
+    {
+      "company": "Tide",
+      "title": "Lead Product Analyst",
+      "location": "India, Bengaluru; India, Delhi NCR; India, Hyderabad | Delhi",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8032588003",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-11-04T09:39:49-05:00"
+    },
+    {
+      "company": "Wave Mobile Money",
+      "title": "Digital Marketing Coordinator",
+      "location": "\">Abidjan, Côte d&#39;Ivoire; Dakar, Senegal",
+      "department": "",
+      "url": "https://www.wave.com/en/careers/job/6184741004/",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "n8n",
+      "title": "Senior/Staff Product Designer",
+      "location": "Germany | Bosnia | Norway | Estonia | Slovenia | Italy | Netherlands | Hungary | Portugal | France | Poland | Serbia | Austria | Finland | Montenegro | Slovakia | Ireland | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece | Ukraine | Sweden",
+      "department": "Product",
+      "url": "https://jobs.ashbyhq.com/n8n/fe05c209-8069-4a88-aeba-8da23488cd30",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-11-19T17:01:25.908+00:00"
+    }
+  ]
 }
