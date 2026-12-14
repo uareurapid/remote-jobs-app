@@ -1,197 +1,237 @@
 {
-  "date": "2026-12-11",
-  "crawl_time_utc": "2026-12-11T11:03:54.970441+00:00",
-  "total_new": 19,
+  "date": "2026-12-14",
+  "crawl_time_utc": "2026-12-14T10:47:17.047991+00:00",
+  "total_new": 23,
   "jobs": [
     {
-      "company": "Casuno",
-      "title": "Senior Talent Acquisition Manager – Commercial (f/m/d)",
-      "location": "Berlin/Remote",
-      "department": "Talent Acquisition",
-      "url": "https://jobs.ashbyhq.com/cosuno/057af559-d6ec-4636-a4e0-d936887344c0",
+      "company": "Attio",
+      "title": "Technical Recruiter ",
+      "location": "London",
+      "department": "Operations",
+      "url": "https://jobs.ashbyhq.com/attio/d1f3257c-7bcc-4281-99da-3e21f86b0502",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-12-11T09:25:14.822+00:00"
+      "posted_at": "2026-12-11T15:17:03.068+00:00"
     },
     {
       "company": "ClickHouse",
-      "title": "Senior Cloud Data Infrastructure Engineer (US Remote)",
-      "location": "United States | Canada",
-      "department": "Engineering",
-      "url": "https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa",
+      "title": "Product Manager, Growth",
+      "location": "United Kingdom | Portugal | Spain | Germany | Italy | Sweden | The Netherlands",
+      "department": "Product",
+      "url": "https://jobs.ashbyhq.com/clickhouse/d624eea0-6241-49a5-95d9-c084451ea191",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-12-10T21:00:13.588+00:00"
+      "posted_at": "2026-12-11T19:33:26.078+00:00"
     },
     {
       "company": "Cohere",
-      "title": "Business Development Representative",
-      "location": "Paris",
-      "department": "Revenue",
-      "url": "https://jobs.ashbyhq.com/cohere/0a177813-45f4-4c72-82f5-50ffe69af39d",
+      "title": "Counsel, Commercial Technology",
+      "location": "United Kingdom | Netherlands | London | Paris | Berlin | Europe",
+      "department": "Business Operations",
+      "url": "https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-12-10T12:55:17.897+00:00"
+      "posted_at": "2026-12-11T16:37:14.457+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Directeur(trice) de comptes principal(e) – Secteur public (Montréal et Est du Canada) / Senior Account Executive - Public Sector (Montreal & Eastern Canada)",
+      "location": "Montreal",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/c6629143-1348-434e-9fb1-0c20b45f88e5",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-12T18:40:46.666+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Revenue Operations Analyst, Reporting & Insights",
+      "location": "Toronto | Canada | United States",
+      "department": "Business Operations",
+      "url": "https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-11T15:32:00.060+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Senior Account Executive - Public Sector (Defence & Intelligence)",
+      "location": "Ottawa | Toronto",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/04bc8710-3c77-4190-b757-d5e04d4f601a",
+      "board": "ashby",
+      "remote": null,
+      "posted_at": "2026-12-12T11:21:52.914+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+      "location": "Montreal",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-12T18:40:50.901+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Senior Counsel, Product and Technology",
+      "location": "Toronto | Canada",
+      "department": "Business Operations",
+      "url": "https://jobs.ashbyhq.com/cohere/0bc4957d-5504-417f-89d3-65cd3c843ac1",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-11T15:19:40.917+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Senior Internal Events Manager",
+      "location": "Toronto",
+      "department": "People Operations",
+      "url": "https://jobs.ashbyhq.com/cohere/8482aa72-ee61-4b6b-8b8b-a9bca856e5c2",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-13T23:56:08.500+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Solutions Architect",
+      "location": "Japan | Tokyo",
+      "department": "Revenue",
+      "url": "https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-14T04:57:46.282+00:00"
+    },
+    {
+      "company": "Cohere",
+      "title": "Sr. Counsel, Public Sector Contracting",
+      "location": "Canada | Toronto",
+      "department": "Business Operations",
+      "url": "https://jobs.ashbyhq.com/cohere/192ca4e9-bab0-4dc3-bee0-672797ba78d4",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-11T15:44:50.473+00:00"
+    },
+    {
+      "company": "Cyclops",
+      "title": "Client Success Manager Remote",
+      "location": "\" rel=\"noopener noreferrer\" target=\"_blank\" class=\"careers-b",
+      "department": "",
+      "url": "https://cyclopsio.applytojob.com/apply/Og2vBCRfxr/Client-Success-Manager-Remote",
+      "board": "generic",
+      "remote": true,
+      "posted_at": ""
+    },
+    {
+      "company": "Cyclops",
+      "title": "Open Positions ↓",
+      "location": "unknown (check listing)",
+      "department": "",
+      "url": "#open-positions",
+      "board": "generic",
+      "remote": false,
+      "posted_at": ""
+    },
+    {
+      "company": "Cyclops",
+      "title": "UK Head Of Compliance And MLRO SMF16 SMF17",
+      "location": "\" rel=\"noopener noreferrer\" target=\"_blank\" class=\"careers-b",
+      "department": "",
+      "url": "https://cyclopsio.applytojob.com/apply/fsR5Bg4oRo/UK-Head-Of-Compliance-And-MLRO-SMF16-SMF17",
+      "board": "generic",
+      "remote": true,
+      "posted_at": ""
+    },
+    {
+      "company": "Cyclops",
+      "title": "VP Of Marketing Remote",
+      "location": "\" rel=\"noopener noreferrer\" target=\"_blank\" class=\"careers-b",
+      "department": "",
+      "url": "https://cyclopsio.applytojob.com/apply/Da0QTMknFH/VP-Of-Marketing-Remote",
+      "board": "generic",
+      "remote": true,
+      "posted_at": ""
     },
     {
       "company": "ElevenLabs",
-      "title": "Customer Incident Response Manager",
-      "location": "New York | London",
-      "department": "Revenue",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/4ea0ae60-6d14-46e7-b4b9-73afc03011fb",
+      "title": "APAC Performance Marketer",
+      "location": "Singapore",
+      "department": "Growth",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/1758cdcf-d7d4-4cfe-83d0-a4cc7b31490e",
       "board": "ashby",
       "remote": true,
-      "posted_at": "2026-12-10T20:59:38.226+00:00"
-    },
-    {
-      "company": "ElevenLabs",
-      "title": "Internal Developer Experience Engineer",
-      "location": "London | Dublin | Croatia | Spain | Hungary | Switzerland | Poland | Czechia",
-      "department": "Engineering & Product",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-12-09T09:51:59.425+00:00"
-    },
-    {
-      "company": "ElevenLabs",
-      "title": "Strategic Account Executive - Netherlands",
-      "location": "Netherlands",
-      "department": "Revenue",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/d2d1efed-213f-45f4-8e18-ba48eaf22020",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-12-10T14:33:33.845+00:00"
+      "posted_at": "2026-12-11T18:32:40.652+00:00"
     },
     {
       "company": "Kong",
-      "title": "Enterprise Account Executive Italy",
-      "location": "Italy",
+      "title": "Enterprise Account Executive",
+      "location": "Switzerland",
       "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/66429990-999a-416f-9765-12be0bc15768",
+      "url": "https://jobs.ashbyhq.com/kong/45e99b8b-e0f6-49e1-8243-a2ff21ba2dc8",
       "board": "ashby",
       "remote": false,
-      "posted_at": "2026-12-10T15:58:01.134+00:00"
-    },
-    {
-      "company": "Kong",
-      "title": "Enterprise Account Executive, Financial Services",
-      "location": "Toronto, Canada",
-      "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/37f51742-e39f-40fd-91a9-fca64557006b",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-12-09T17:37:07.660+00:00"
-    },
-    {
-      "company": "Kong",
-      "title": "Senior Software Engineer, Kong Identity",
-      "location": "Toronto, Canada",
-      "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/7d0c4142-41fc-4bca-9d97-e4e77d1bceaf",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-12-10T20:49:22.785+00:00"
-    },
-    {
-      "company": "Kong",
-      "title": "Software Engineering Manager, Kong Identity",
-      "location": "Washington, United States | Toronto, Canada",
-      "department": "All Cost Center",
-      "url": "https://jobs.ashbyhq.com/kong/1323a32b-bb47-4c31-b4e9-f84ba1e82969",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-12-10T20:32:53.549+00:00"
+      "posted_at": "2026-12-11T15:50:25.604+00:00"
     },
     {
       "company": "OLX",
-      "title": "Key Account Manager - OLX Praca",
-      "location": "Krakow, Poland Sales remote",
-      "department": "Sales",
-      "url": "https://jobs.eu.lever.co/olx/6037825c-0a06-41b5-97df-4fa00243fe08",
+      "title": "Social and Community Manager (Real Estate)",
+      "location": "Warsaw, Poland Marketing hybrid",
+      "department": "Marketing",
+      "url": "https://jobs.eu.lever.co/olx/d31c69dd-1d30-4c21-8278-ddb0d7f3ec34",
       "board": "lever",
+      "remote": false,
+      "posted_at": "2026-12-14T09:34:51Z"
+    },
+    {
+      "company": "QuintoAndar",
+      "title": "Grupo QuintoAndar | Gerente de Projetos - Finance Transformation Office",
+      "location": "São Paulo, São Paulo, Brazil",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4538420009",
+      "board": "greenhouse",
+      "remote": false,
+      "posted_at": "2026-12-11T10:18:32-05:00"
+    },
+    {
+      "company": "Runway",
+      "title": "Sr/Staff Product Manager, ML Research",
+      "location": "Remote",
+      "department": "Product",
+      "url": "https://jobs.ashbyhq.com/runway-ml/fc409275-6797-4504-9be9-3215276d3645",
+      "board": "ashby",
       "remote": true,
-      "posted_at": "2026-12-10T13:35:16Z"
+      "posted_at": "2026-12-11T22:50:59.997+00:00"
     },
     {
-      "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Account Manager - Onboarding B2B (Belo Horizonte/MG)",
-      "location": "Brasil | Belo Horizonte",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4525104009",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-12-10T16:35:53-05:00"
-    },
-    {
-      "company": "QuintoAndar",
-      "title": "Grupo QuintoAndar | Account Manager - Onboarding B2B (São Paulo/SP)",
-      "location": "Brasil | São Paulo",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4525095009",
-      "board": "greenhouse",
-      "remote": false,
-      "posted_at": "2026-12-10T16:25:55-05:00"
+      "company": "Sardine",
+      "title": "Enterprise Business Development Representative",
+      "location": "Brazil",
+      "department": "Sales",
+      "url": "https://jobs.ashbyhq.com/sardine/a13f4462-382b-45d7-964d-40f50f09cbc9",
+      "board": "ashby",
+      "remote": true,
+      "posted_at": "2026-12-11T17:16:02.742+00:00"
     },
     {
       "company": "Tide",
-      "title": "Salesforce Admin",
-      "location": "India, Hyderabad | Hyderabad",
+      "title": "Team Manager - Transaction Monitoring  (AML and Prohibited Activities)",
+      "location": "Bulgaria | Sofia",
       "department": "",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7712994003",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8229191003",
       "board": "greenhouse",
       "remote": false,
-      "posted_at": "2026-12-10T14:34:27-05:00"
+      "posted_at": "2026-12-11T09:21:56-05:00"
     },
     {
       "company": "Wave Mobile Money",
-      "title": "Agent Operations Regional Lead",
+      "title": "Senior Legal Counsel (Expansion and New Markets, Francophone)",
       "location": "\">Kinshasa, Democratic Republic of the Congo",
       "department": "",
-      "url": "https://www.wave.com/en/careers/job/6201584004/",
+      "url": "https://www.wave.com/en/careers/job/6289423004/",
       "board": "generic",
       "remote": false,
       "posted_at": ""
-    },
-    {
-      "company": "Wave Mobile Money",
-      "title": "HR Systems Analyst",
-      "location": "\">Dakar, Senegal",
-      "department": "",
-      "url": "https://www.wave.com/en/careers/job/6288371004/",
-      "board": "generic",
-      "remote": true,
-      "posted_at": ""
-    },
-    {
-      "company": "Wave Mobile Money",
-      "title": "Product Engineer",
-      "location": "\">Freetown, Sierra Leone",
-      "department": "",
-      "url": "https://www.wave.com/en/careers/job/6109405004/",
-      "board": "generic",
-      "remote": true,
-      "posted_at": ""
-    },
-    {
-      "company": "n8n",
-      "title": "Manager, Deployment Strategists - EMEA",
-      "location": "Germany | Bosnia | Norway | Estonia | Latvia | Slovenia | Netherlands | Hungary | Portugal | Poland | Serbia | Austria | Finland | Montenegro | Albania | Lithuania | Slovakia | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
-      "department": "Sales",
-      "url": "https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-12-10T15:58:56.783+00:00"
-    },
-    {
-      "company": "n8n",
-      "title": "Partner Manager OEM",
-      "location": "Berlin, Germany | Estonia | Latvia | Slovenia | Netherlands | Hungary | Portugal | Poland | Serbia | Germany | Austria | Finland | Ireland | Bulgaria | Denmark | Belgium | Czech Republic | United Kingdom | Croatia | Spain | Greece",
-      "department": "Sales",
-      "url": "https://jobs.ashbyhq.com/n8n/adfc669a-07a2-4387-8b55-828550301efe",
-      "board": "ashby",
-      "remote": true,
-      "posted_at": "2026-12-10T15:41:35.766+00:00"
     }
   ]
 }
